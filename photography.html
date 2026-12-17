@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alex Andronache · Photography</title><meta name="description" content="Alex Andronache, visual journalist in London: written work, documentary photography and CV.">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Newsreader:ital,wght@0,400;0,600;1,400&amp;family=Space+Mono:wght@400;700&amp;family=Caveat:wght@500;700&amp;display=swap">
+<style>
+body{margin:0}
+.s{background:#fbf9f4;color:#111;font-family:Newsreader,Georgia,serif;font-size:20px;line-height:1.5;max-width:1440px;margin:0 auto;overflow:clip}
+a{color:#111}a:focus-visible{outline:4px solid #ff2e93;outline-offset:3px}
+.an{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;margin:0;line-height:.92}
+.mo{font-family:'Space Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+@media (min-width:901px){.mo{font-size:14px}}
+.hd{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px 28px;padding:18px 48px;border-bottom:2px solid #111;position:sticky;top:0;z-index:50;background:#fbf9f4}
+.logo{font-family:Anton,sans-serif;text-transform:uppercase;font-size:28px;text-decoration:none;letter-spacing:.02em}
+.nv{display:flex;gap:6px;flex-wrap:wrap}
+.nb{display:inline-block;min-height:44px;line-height:44px;padding:0 14px;font-family:'Space Mono',monospace;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-bottom:3px solid transparent}
+@media (hover:hover) and (pointer:fine){.nb:hover{border-bottom-color:#111}}
+.cur{border-bottom-color:#ff2e93}
+.sec{padding:72px 48px}
+.gp{display:flex;align-items:flex-end;padding:10px;box-sizing:border-box;width:100%;background-color:#b9b9b9;background-image:radial-gradient(#929292 1px,transparent 1.5px);background-size:6px 6px;font-family:'Space Mono',monospace;font-size:13px;color:#111}
+.fr{position:relative}
+.fr.hair{border:1px solid #111}
+.lab{display:inline-block;font-family:'Space Mono',monospace;font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:2px solid #111;padding:2px 10px}
+.btn{display:inline-block;min-height:48px;line-height:48px;padding:0 26px;font-family:Anton,sans-serif;font-size:20px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;background:#111;color:#fbf9f4;border:2px solid #111}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:#ff2e93;border-color:#ff2e93;color:#fff}}
+.mq{background:#111;color:#fbf9f4;overflow:hidden;white-space:nowrap;padding:12px 0;font-family:Anton,sans-serif;font-size:30px;text-transform:uppercase;letter-spacing:.04em}
+.mq div{display:inline-block;animation:marq 28s linear infinite}
+.mq b{color:#ff2e93;font-weight:400;padding:0 22px}
+.mq.red{background:#ff2e93;color:#111}.mq.red b{color:#111}.mq.rev div{animation-direction:reverse}
+.grid>*:nth-child(3n+2){animation-range:entry 8% entry 68%}.grid>*:nth-child(3n+3){animation-range:entry 16% entry 76%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px 36px}
+.ln{border-bottom:2px solid #111;height:40px;font-family:'Space Mono',monospace;font-size:13px;color:#555;display:flex;align-items:flex-end}
+.tile{display:block;text-decoration:none;border:2px solid #111;padding:28px;min-height:230px;position:relative;transition:background .25s,color .25s}
+@media (hover:hover) and (pointer:fine){.tile:hover{background:#111;color:#fbf9f4}}
+.hl{font-family:Newsreader,Georgia,serif;font-weight:600;font-size:28px;line-height:1.2;margin:0 0 8px}
+.ft{border-top:2px solid #111;padding:26px 48px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.skip{position:absolute;left:-9999px}
+.vl{position:relative}
+.vl>:where(:not(.vline)){position:relative;z-index:1}
+.vline{position:absolute;width:12px;z-index:0;pointer-events:none;overflow:visible;transform-origin:top;animation:grow linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+.vline path{fill:none;stroke:#111;stroke-width:3px;stroke-linecap:round;vector-effect:non-scaling-stroke;filter:url(#marker)}
+.vline.red path{stroke:#ff2e93}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.alb .go{display:inline-block;font-weight:600;border-bottom:2px solid #111;transition:border-color .2s}
+.ser{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:end}
+.ph{columns:3 320px;column-gap:32px}
+.ph-f{break-inside:avoid;margin:0 0 40px}
+.ph-f img{display:block;width:100%;height:auto;background:#d8d5cc}
+.ph-f figcaption{margin-top:12px;font-size:17px;line-height:1.4;display:flex;gap:12px;align-items:baseline}
+.ph-f figcaption .mo{flex:none;color:#555}
+@media (max-width:900px){.ser{grid-template-columns:1fr;gap:24px}}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+.collage{position:relative;height:600px}
+.dr{max-width:100%}
+@media (max-width:900px){.hero{grid-template-columns:1fr}.collage{height:480px}}
+@media (max-width:600px){.sec{padding:48px 20px}.hd,.ft{padding-left:20px;padding-right:20px}.mq{font-size:22px}.collage{height:auto;aspect-ratio:1/1}.collage .gp{height:auto!important;aspect-ratio:4/3}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.rv{animation:rise cubic-bezier(.23,1,.32,1) both;animation-timeline:view();animation-range:entry 0% entry 40%}
+.dr path{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 1.6s ease-out .3s forwards}
+@media (prefers-reduced-motion:reduce){.rv,.mq div,.dr path{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
+.hi{background:linear-gradient(176deg,transparent 0 50%,#ffe500 50% 90%,transparent 90%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .06em}
+.mq{background:#ffe500!important;color:#111!important}.mq b{color:#ff2e93!important}
+.mq.red{background:#ff2e93!important}.mq.red b{color:#111!important}
+.ft{background:#111;color:#fbf9f4;border-top:0!important}.ft a{color:#ffe500}@media (hover:hover) and (pointer:fine){.ft a:hover{color:#ff2e93}}
+.bgp{background:#ff2e93}.bgy{background:#ffe500}
+.bgp .mo,.bgy .mo,.bgp .gp,.bgy .gp{color:#111!important}
+@media (hover:hover) and (pointer:fine){.bgp .btn:hover{background:#ffe500;border-color:#ffe500;color:#111}}
+@media (hover:hover) and (pointer:fine){.bgp a:hover{color:#fbf9f4}}
+.bgp .dr path{stroke:#111}
+.bgp .ln,.bgy .ln{color:#111}
+main{position:relative}
+.uline{position:absolute;left:0;top:0;width:100%;height:100%;z-index:0;pointer-events:none;overflow:visible}
+.uline path{fill:none;stroke:#ff2e93;stroke-width:3px;stroke-linecap:round;stroke-linejoin:round;filter:url(#marker)}
+.uline path.ghost{stroke-width:1.4px;opacity:.55}
+.albs{display:flex;flex-direction:column;gap:88px}
+.alb{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:center;text-decoration:none;color:#111}
+.alb .stack{position:relative;z-index:1;border:2px solid #111;box-shadow:10px 10px 0 #111;transition:transform .2s cubic-bezier(.23,1,.32,1),box-shadow .2s cubic-bezier(.23,1,.32,1)}
+.alb .stack img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+@media (hover:hover) and (pointer:fine){.alb:hover .stack{transform:translate(-4px,-4px);box-shadow:14px 14px 0 #111}}
+.alb:active .stack{transform:translate(2px,2px);box-shadow:6px 6px 0 #111}
+.ctag{position:absolute;top:-14px;left:24px;background:#fff;font-family:Arial,sans-serif;font-size:15px;padding:3px 10px;transform:rotate(-3deg);box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.strip{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:0 0 26px}
+.strip img,.strip .more{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border:2px solid #111;box-sizing:border-box}
+.strip .more{display:flex;align-items:center;justify-content:center;background:#111;color:#ffe500;font-size:26px}
+.go{font-weight:600;font-size:20px;border-bottom:2px solid #111}
+@media (hover:hover) and (pointer:fine){.alb:hover .go{border-bottom-color:#ff2e93}}
+.nxs{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 40px}
+.nxt-s{padding-top:56px;padding-bottom:56px}
+.nxs a{color:#111;font-weight:600}
+@media (max-width:900px){.alb{grid-template-columns:1fr;gap:36px}}
+@media (prefers-reduced-motion:reduce){.alb .stack{transition:none}}
+.kit{max-width:640px;margin:18px 0 0;padding-left:12px;border-left:3px solid #ff2e93;line-height:1.6}
+.logo{transition:color .2s}@media (hover:hover) and (pointer:fine){.logo:hover{color:#ff2e93}}
+.navt{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.burger{display:none}
+@media (max-width:760px){
+.hd{flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.burger{display:flex;flex-direction:column;justify-content:center;gap:6px;width:48px;height:48px;margin-left:auto;cursor:pointer;border:2px solid #111;background:#ffe500;box-sizing:border-box;padding:0 10px}
+.burger span{display:block;height:3px;background:#111;border-radius:2px;transition:transform .2s cubic-bezier(.23,1,.32,1),opacity .15s}
+.navt:checked+.burger{background:#ff2e93}
+.navt:checked+.burger span:nth-child(1){transform:translateY(9px) rotate(45deg)}
+.navt:checked+.burger span:nth-child(2){opacity:0}
+.navt:checked+.burger span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+.navt:focus-visible+.burger{outline:4px solid #ff2e93;outline-offset:3px}
+.nv{display:none;width:100%;flex-direction:column;gap:0;border-top:2px solid #111;margin-top:4px}
+.navt:checked~.nv{display:flex}
+.nv .nb{min-height:52px;line-height:52px;font-size:15px;border-bottom:1px solid #111;padding:0 4px}
+.nv .nb.cur{color:#ff2e93;border-bottom-color:#111}
+}
+@media (max-width:760px) and (prefers-reduced-motion:reduce){.burger span{transition:none}}
+
+.uline path{stroke-dasharray:1;visibility:hidden;stroke-dashoffset:1;animation:sdraw 2.6s cubic-bezier(.45,0,.2,1) .6s forwards}
+@keyframes sdraw{from{visibility:visible}to{visibility:visible;stroke-dashoffset:0}}
+.idx{position:relative}
+.igr{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:20px 16px}
+.it{position:relative;z-index:2;display:flex;flex-direction:column;gap:8px;background:#fbf9f4;text-decoration:none;color:#111;padding-bottom:4px}
+.iti{display:block;aspect-ratio:4/5;overflow:hidden;background:#e9e5dc}
+.iti img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s cubic-bezier(.23,1,.32,1)}
+.itm{font-size:13px;color:#444;margin-top:4px}
+.itt{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(18px,1.6vw,24px);line-height:1;transition:color .2s}
+@media (hover:hover) and (pointer:fine){.it:hover .iti img{transform:scale(1.05)}.it:hover .itt{color:#ff2e93}}
+.it:focus-visible{outline:none}.it:focus-visible .iti{outline:4px solid #ff2e93;outline-offset:3px}
+.abl{position:relative;z-index:2;margin:0 0 48px;display:inline-block;background:#fbf9f4;padding-right:8px}
+@media (max-width:1100px){.igr{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:760px){.igr{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.iti{aspect-ratio:1/1}}
+.albsec{position:relative}
+.alh{position:relative;z-index:2;display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 24px;margin:0 0 32px;width:max-content;max-width:100%}
+.alh .an{font-size:clamp(48px,6vw,92px)}
+.alh .mo{margin:0}
+.albs2{display:flex;flex-direction:column;gap:clamp(56px,6vw,88px);padding-bottom:48px}
+.ar{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center;text-decoration:none;color:#111}
+@media (hover:hover) and (pointer:fine){.ar:hover{color:#111}}
+.ari{position:relative;z-index:2;display:block;overflow:hidden;background:#e9e5dc}
+.ari img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s cubic-bezier(.23,1,.32,1)}
+.L .ari{aspect-ratio:3/2}.P .ari{aspect-ratio:1/1}
+.o.L .ari{grid-column:1/7}.o.L .art{grid-column:8/12}
+.o.P .ari{grid-column:2/6}.o.P .art{grid-column:7/11}
+.e.L .ari{grid-column:7/13;grid-row:1}.e.L .art{grid-column:2/6;grid-row:1}
+.e.P .ari{grid-column:8/12;grid-row:1}.e.P .art{grid-column:3/7;grid-row:1}
+.art{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.arn{font-size:13px;color:#444}.arn b{color:#ff2e93}
+.arh{font-size:clamp(44px,4.8vw,72px);line-height:.92}
+.ard{font-size:20px;line-height:1.45;max-width:32ch}
+.arg{font-weight:700;font-size:13px;border-bottom:2px solid #111;padding-bottom:3px;transition:color .2s,border-color .2s}
+@media (hover:hover) and (pointer:fine){.ar:hover .ari img{transform:scale(1.03)}.ar:hover .arg{color:#ff2e93;border-color:#ff2e93}}
+.ar:focus-visible{outline:none}.ar:focus-visible .ari{outline:4px solid #ff2e93;outline-offset:4px}
+@media (max-width:1000px){.ard{font-size:18px}}
+@media (max-width:760px){
+.albs2{gap:72px}
+.ar{grid-template-columns:1fr;row-gap:20px}
+.ar .ari,.ar .art{grid-column:1/-1!important;grid-row:auto!important}
+.P .ari{aspect-ratio:4/5}
+.art{gap:12px;padding-right:12px}}
+@media (prefers-reduced-motion:reduce){.uline path{animation:none;stroke-dashoffset:0;visibility:visible}.ari img,.arg,.iti img{transition:none}}
+
+.logo{position:relative;display:inline-block}
+.ldd{position:absolute;pointer-events:none;overflow:visible}
+.ldd.b{left:calc(100% + 3px);top:-12px;width:26px;height:26px}
+.ldd.s{left:-24px;top:-13px;width:19px;height:19px}
+.ldd.u{left:-2px;bottom:-8px;width:calc(100% + 4px);height:9px}
+.ldd path{fill:none;stroke:#ff2e93;stroke-width:2.5px;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .3s cubic-bezier(.23,1,.32,1)}
+.ldd.u path{stroke-width:3px}
+.ldd path{opacity:0}@media (hover:hover) and (pointer:fine){.logo:hover .ldd path{stroke-dashoffset:0;opacity:1}}
+@media (hover:hover) and (pointer:fine){.logo:hover .ldd.b path:nth-child(2){transition-delay:.06s}}@media (hover:hover) and (pointer:fine){.logo:hover .ldd.b path:nth-child(3){transition-delay:.12s}}
+@media (hover:hover) and (pointer:fine){.logo:hover .ldd.u path{transition:stroke-dashoffset .5s cubic-bezier(.23,1,.32,1) .05s}}
+@media (hover:hover) and (pointer:fine){.logo:hover .ldd.s path{transition-delay:.15s}}
+@media (max-width:760px){.ldd.s{display:none}}
+.ldd path{filter:url(#lcray);stroke-width:3.4px!important}
+.ldd.s path{stroke:#2b3fd6}.ldd.b path{stroke:#2b3fd6}.ldd.u path{stroke:#ff2e93;stroke-width:4px!important}
+@media (prefers-reduced-motion:reduce){.ldd path{transition:none}}
+
+/* hover an album cover to glimpse a second photo from inside it */
+.ari .alt2{position:absolute;inset:0;opacity:0;transition:opacity .35s ease,transform .4s cubic-bezier(.23,1,.32,1);pointer-events:none}
+@media (hover:hover) and (pointer:fine){.ar:hover .ari .alt2{opacity:1;transform:scale(1.03)}}
+@media (prefers-reduced-motion:reduce){.ari .alt2{transition:opacity .2s ease}}
+
+/* motion polish: things are just there (no fade-up on scroll), buttons press, banner calms on hover */
+.rv{animation:none!important;opacity:1!important;transform:none!important}
+.btn{transition:background-color .2s ease,border-color .2s ease,color .2s ease,scale .16s cubic-bezier(.23,1,.32,1)}
+.btn:active{scale:.97}
+.mq div{animation-duration:40s!important}
+@media (hover:hover) and (pointer:fine){.mq:hover div{animation-play-state:paused}}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:active{scale:1}}
+</style>
+</head><body>
+<div class="s"><svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="marker" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="n"></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5"></feDisplacementMap></filter><filter id="crayon" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="4" result="n"></feTurbulence><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -2.4 0 0 0 2.05" result="a"></feColorMatrix><feComposite in="SourceGraphic" in2="a" operator="in" result="g"></feComposite><feDisplacementMap in="g" in2="n" scale="2.5"></feDisplacementMap></filter></defs></svg><a class="skip" href="#main">Skip to content</a><header class="hd"><svg width="0" height="0" aria-hidden="true" style="position:absolute"><filter id="lcray" filterUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="60"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="9" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -2.6 0 0 0 2.1" result="a"/><feComposite in="SourceGraphic" in2="a" operator="in" result="g"/><feDisplacementMap in="g" in2="n" scale="1.6"/></filter></svg><a class="logo" href="index.html">Alex Andronache<svg class="ldd s" viewBox="0 0 20 20" aria-hidden="true"><path pathLength="1" d="M10 2 L10 18 M2 10 L18 10 M4.5 4.5 L15.5 15.5 M15.5 4.5 L4.5 15.5"/></svg><svg class="ldd b" viewBox="0 0 30 30" aria-hidden="true"><path pathLength="1" d="M3 22 L13 13"/><path pathLength="1" d="M5 28 L19 26"/><path pathLength="1" d="M2 14 Q4 8 3 2"/></svg><svg class="ldd u" viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 Q 20 1 40 6 T 80 6 T 120 6 T 160 6 T 198 5"/></svg></a><input type="checkbox" id="navt" class="navt" aria-label="Open menu"><label for="navt" class="burger" aria-hidden="true"><span></span><span></span><span></span></label><nav class="nv" aria-label="Main"><a class="nb" href="index.html">Home</a><a class="nb" href="work.html">Written work</a><a class="nb cur" href="photography.html" aria-current="page">Photography</a><a class="nb" href="about.html">About</a><a class="nb" href="contact.html">Contact</a></nav></header><main id="main"><svg class="uline" aria-hidden="true"  preserveAspectRatio="none" data-bind='[["viewBox", "{{ uvb }}"]]'><path pathLength="1" data-bind='[["d", "{{ ud }}"]]'></path><path class="ghost" pathLength="1" data-bind='[["d", "{{ ug }}"]]'></path></svg>
+<section class="sec" style="padding-bottom:24px"><h1 class="an" style="font-size:clamp(56px, 12vw, 180px)"><span class="hi">Photography</span></h1><svg class="dr" aria-hidden="true" viewBox="0 0 520 30" style="display:block;width:520px;max-width:100%"><path d="M4.0 16.5 C8.7 15.9 23.0 13.4 32.4 13.0 C41.9 12.6 51.4 14.3 60.9 14.2 C70.4 14.0 79.9 12.7 89.3 12.1 C98.8 11.6 108.3 11.0 117.8 10.8 C127.3 10.6 136.7 11.0 146.2 11.1 C155.7 11.3 165.2 11.6 174.7 11.7 C184.1 11.9 193.6 12.2 203.1 12.0 C212.6 11.8 222.1 10.7 231.6 10.6 C241.0 10.4 250.5 11.1 260.0 11.4 C269.5 11.7 279.0 12.0 288.4 12.5 C297.9 13.0 307.4 13.8 316.9 14.3 C326.4 14.7 335.9 15.2 345.3 15.2 C354.8 15.1 364.3 13.9 373.8 14.0 C383.3 14.0 392.7 15.2 402.2 15.6 C411.7 16.0 421.2 16.1 430.7 16.5 C440.1 16.9 449.6 17.7 459.1 18.1 C468.6 18.4 478.1 18.2 487.6 18.6 C497.0 19.0 512.9 20.0 516.0 20.5 C519.1 20.9 524.4 20.8 506.0 21.5 C487.6 22.2 442.3 24.2 405.6 24.9 C368.9 25.6 305.9 25.4 286.0 25.5" fill="none" stroke="#ff2e93" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" filter="url(#marker)"></path><path class="ghost" d="M2.8 17.3 C7.6 16.7 21.9 14.1 31.7 13.7 C41.5 13.4 52.0 15.4 61.7 15.3 C71.5 15.2 80.7 13.6 90.3 13.0 C99.8 12.4 110.0 12.0 119.2 11.6 C128.4 11.2 136.6 10.7 145.7 10.7 C154.7 10.7 164.1 11.2 173.6 11.5 C183.0 11.8 192.7 12.6 202.1 12.4 C211.6 12.2 220.5 10.4 230.3 10.3 C240.1 10.2 251.4 11.8 260.9 12.0 C270.3 12.2 277.7 11.3 287.0 11.5 C296.2 11.7 306.6 12.8 316.4 13.2 C326.2 13.6 335.9 13.8 345.5 14.1 C355.1 14.4 364.4 14.5 374.0 14.7 C383.7 15.0 393.7 15.2 403.2 15.6 C412.8 16.0 422.1 16.9 431.5 17.1 C440.8 17.3 449.9 16.7 459.2 17.0 C468.6 17.3 478.0 18.3 487.6 18.9 C497.2 19.6 513.5 20.6 516.8 20.9 C520.1 21.2 526.2 20.2 507.4 20.7 C488.7 21.2 441.3 23.0 404.2 23.8 C367.2 24.7 304.9 25.3 285.0 25.7" fill="none" stroke="#ff2e93" stroke-width="2.5" stroke-linecap="round" opacity=".6" filter="url(#marker)"></path></svg><p class="rv" style="max-width:600px;margin:22px 0 0;font-size:22px">Street portraits and documentary photography around London. I go where people live and work, and ask them if I can take their picture.</p><p class="mo kit rv">Shot on a Fujifilm X-T3 · I always ask before taking someone’s portrait. Crowds and street scenes are the exception.</p></section>
+<section class="sec albsec" style="padding-top:56px" aria-labelledby="alb-h"><div class="alh"><h2 class="an" id="alb-h">Albums</h2><p class="mo">9 albums · 96 photographs · newest first</p></div><div class="albs2"><a class="ar o L" href="women-in-sport.html"><span class="ari"><img src="assets/c36b430ab28a66e00979be35efc7dee6.jpg" alt="A goalkeeper rests her foot on a pink ball at a floodlit training session." loading="lazy" decoding="async" style="object-position:35% 55%"><img class="alt2" src="assets/757fcad380877b49b52b46c59360dda9.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></span><span class="art"><span class="arn mo"><b>01</b> · November 2026 · 6 photographs</span><span class="an arh">Women in sport</span><span class="ard">A women’s football team training under floodlights on a cold November night.</span><span class="arg mo">Open album →</span></span></a><a class="ar e P" href="oxford-street.html"><span class="ari"><img src="assets/f87b2c0d91640698f937c24954199179.jpg" alt="Alexander, smiling with silver grills, rests his chin on his folded arms." loading="lazy" decoding="async" style="object-position:50% 35%"><img class="alt2" src="assets/a99d4e7efe43144482f3639ad8e29e68.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></span><span class="art"><span class="arn mo"><b>02</b> · June 2026 · 6 photographs</span><span class="an arh">Oxford Street</span><span class="ard">Ely and Alexander, waiting around their car on Oxford Street one June evening.</span><span class="arg mo">Open album →</span></span></a><a class="ar o L" href="dalston-kingsland.html"><span class="ari"><img src="assets/8ae07de8aad9e8848129d92c493ab4b8.jpg" alt="A man in a hood against a graffitied shutter at Ridley Road Market." loading="lazy" decoding="async" style="object-position:50% 35%"><img class="alt2" src="assets/15f326f7c99d1f56bb13a16be61ddec6.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></span><span class="art"><span class="arn mo"><b>03</b> · March 2026 · 19 photographs</span><span class="an arh">Dalston Kingsland</span><span class="ard">Street portraits around Ridley Road Market in East London.</span><span class="arg mo">Open album →</span></span></a><a class="ar e P" href="lolly.html"><span class="ari"><img src="assets/7b38fd78af90a904769b9562168a686e.jpg" alt="Lolly leans on a board and shouts at the camera." loading="lazy" decoding="async" style="object-position:50% 30%"><img class="alt2" src="assets/97b872d2b9e6f50187d129c13d1c69a0.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></span><span class="art"><span class="arn mo"><b>04</b> · January 2026 · 12 photographs</span><span class="an arh">Lolly’s workshop</span><span class="ard">A day with Lolly, a set builder, in his workshop: sawdust, foam board and a tin of biscuits.</span><span class="arg mo">Open album →</span></span></a><a class="ar o L" href="street.html"><span class="ari"><img src="assets/ec5a2d6ae456d532d4f7caeab1550af3.jpg" alt="A person in a hood walks past a green mural being painted on Brick Lane." loading="lazy" decoding="async" style="object-position:55% 50%"><img class="alt2" src="assets/0f66bcbece4d71f344a92bc3fafe8a9c.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></span><span class="art"><span class="arn mo"><b>05</b> · December 2025 · 4 photographs</span><span class="an arh">Street</span><span class="ard">Odds and ends from Brick Lane, Shoreditch and around: a mural going up and a billboard with someone inside it.</span><span class="arg mo">Open album →</span></span></a><a class="ar e P" href="luka.html"><span class="ari"><img src="assets/feaee9fbe1f0586f205d415a5c720aa1.jpg" alt="Luka, in a white Boston cap, leans his head against a blue and white tiled wall." loading="lazy" decoding="async" style="object-position:50% 40%"><img class="alt2" src="assets/5a5ead24666e4cf57d799c92e749d18f.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></span><span class="art"><span class="arn mo"><b>06</b> · November 2025 · 20 photographs</span><span class="an arh">Luka, Shoreditch</span><span class="ard">A shoot with Luka, walking around Shoreditch and stopping wherever a wall looked good.</span><span class="arg mo">Open album →</span></span></a><a class="ar o P" href="mile-klub.html"><span class="ari"><img src="assets/62bcd40102a7b48c5cea0d928de9de8b.jpg" alt="A man with braids in a black hoodie with a big white M patch, at a barber’s." loading="lazy" decoding="async" style="object-position:50% 30%"><img class="alt2" src="assets/0daf34da83d09f7d51b4d73dc278e0c5.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></span><span class="art"><span class="arn mo"><b>07</b> · October 2025 · 8 photographs</span><span class="an arh">Mile Klub</span><span class="ard">My first fashion shoot: a friend’s start-up brand, shot in a studio, a barber’s and out at night.</span><span class="arg mo">Open album →</span></span></a><a class="ar e P" href="nathaniel.html"><span class="ari"><img src="assets/46eecf11b4dc7943d3cb6b0e17b93996.jpg" alt="Nathaniel, in an olive jacket with a leather collar, stands in front of a green and orange mural." loading="lazy" decoding="async" style="object-position:50% 28%"><img class="alt2" src="assets/f5fa937e57068134b73bc2f0a304ff2a.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></span><span class="art"><span class="arn mo"><b>08</b> · Summer 2025 · 16 photographs</span><span class="an arh">Nathaniel, Farringdon</span><span class="ard">My first shoot on the Fujifilm: Nathaniel, who I met on Brick Lane, after dark in Farringdon.</span><span class="arg mo">Open album →</span></span></a><a class="ar o L" href="riwaaj.html"><span class="ari"><img src="assets/c673a1eebe28c786b9e171971a975d84.jpg" alt="Riwaaj in a yellow cap and blue jacket in front of a graffiti-covered wall." loading="lazy" decoding="async" style="object-position:50% 45%"><img class="alt2" src="assets/b743e8c98ad0df2f9a4f185d4afd263e.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></span><span class="art"><span class="arn mo"><b>09</b> · January 2025 · 5 photographs</span><span class="an arh">Riwaaj</span><span class="ard">Where it all started: a camera borrowed from uni and my friend Riwaaj, to see if I’d enjoy it.</span><span class="arg mo">Open album →</span></span></a></div></section>
+<section class="sec bgp nxt-s"><div class="nxs"><p class="an" style="font-size:clamp(34px,4vw,56px);margin:0">More albums on the way</p><p style="margin:0;max-width:520px">I’m always out shooting. See what I’m working on next on <a href="https://www.instagram.com/alexandronachevis/" target="_blank" rel="noopener">Instagram @alexandronachevis</a>.</p></div></section>
+</main><footer class="ft"><span class="mo">© 2026 Alex Andronache · Visual journalist</span><span class="mo"><a href="mailto:alexandronache57@yahoo.com?subject=Hi%20Alex" target="_blank" rel="noopener">Email</a> · <a href="https://www.instagram.com/alexandronachevis/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.linkedin.com/in/alexmariaandronache" target="_blank" rel="noopener">LinkedIn</a> · <a href="assets/Alex-Andronache-CV.pdf" download="Alex-Andronache-CV.pdf" target="_blank" rel="noopener">CV</a></span></footer></div>
+
+<script>
+class DCLogic{constructor(){this.state=this.state||{};}
+setState(o){Object.assign(this.state,o);document.querySelectorAll('[data-bind]').forEach(el=>{JSON.parse(el.dataset.bind).forEach(([a,t])=>el.setAttribute(a,t.replace(/\{\{\s*(\w+)\s*\}\}/g,(_,k)=>this.state[k]??'')));});}}
+</script>
+<script>
+
+class Component extends DCLogic {
+  state = { uvb: '0 0 10 10', ud: '', ug: '' };
+  redraw = () => { cancelAnimationFrame(this.raf); this.raf = requestAnimationFrame(() => this.draw()); };
+  componentDidMount() {
+    this.draw();
+    window.addEventListener('resize', this.redraw);
+    if (window.ResizeObserver) { this.ro = new ResizeObserver(this.redraw); const m = document.querySelector('.s main'); if (m) this.ro.observe(m); }
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(this.redraw);
+    setTimeout(this.redraw, 600);
+  }
+  componentWillUnmount() { window.removeEventListener('resize', this.redraw); if (this.ro) this.ro.disconnect(); cancelAnimationFrame(this.raf); }
+  draw() {
+    const main = document.querySelector('.s main');
+    if (!main) return;
+    const mr = main.getBoundingClientRect(), W = mr.width, H = mr.height;
+    if (!W || !H) return;
+    const rel = el => { const r = el.getBoundingClientRect(); return { l: r.left - mr.left, t: r.top - mr.top, r: r.right - mr.left, b: r.bottom - mr.top, w: r.width, h: r.height }; };
+    let seed = 11;
+    const rnd = (a, b) => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return a + (b - a) * (((t ^ (t >>> 14)) >>> 0) / 4294967296); };
+    const pts = [];
+    // a gentle hand-drawn run from (x0,y0) to (x1,y1), easing across and wobbling a little
+    const run = (x0, y0, x1, y1, wob) => { const n = Math.max(2, Math.round(Math.abs(y1 - y0) / 32)); for (let i = 1; i <= n; i++) { const u = i / n, e = u * u * (3 - 2 * u); pts.push([x0 + (x1 - x0) * e + wob * Math.sin(u * Math.PI * 1.7 + seed % 3) + rnd(-1.2, 1.2), y0 + (y1 - y0) * u]); } };
+    if (!this.route(rel, W, H, pts, run, rnd)) return;
+    const path = P => { let o = 'M' + P[0][0].toFixed(1) + ' ' + P[0][1].toFixed(1); for (let i = 1; i < P.length; i++) { const p0 = P[Math.max(i - 2, 0)], p1 = P[i - 1], p2 = P[i], p3 = P[Math.min(i + 1, P.length - 1)]; o += ' C' + (p1[0] + (p2[0] - p0[0]) / 6).toFixed(1) + ' ' + (p1[1] + (p2[1] - p0[1]) / 6).toFixed(1) + ' ' + (p2[0] - (p3[0] - p1[0]) / 6).toFixed(1) + ' ' + (p2[1] - (p3[1] - p1[1]) / 6).toFixed(1) + ' ' + p2[0].toFixed(1) + ' ' + p2[1].toFixed(1); } return o; };
+    const ud = path(pts), ug = path(pts.map(([x, y]) => [x + rnd(-1.8, 1.8), y + rnd(-1.8, 1.8)]));
+    const uvb = '0 0 ' + W.toFixed(1) + ' ' + H.toFixed(1);
+    if (ud !== this.state.ud || uvb !== this.state.uvb) this.setState({ uvb, ud, ug });
+  }
+  // Photography: from beside the title, then down the gaps between photos and words, ducking behind three of the album covers
+  route(rel, W, H, pts, run) {
+    const hi = document.querySelector('.s h1 .hi'), rows = Array.from(document.querySelectorAll('.albs2 .ar'));
+    if (!hi || rows.length < 2) return false;
+    const h = rel(hi);
+    const R = rows.map(r => ({ a: rel(r), i: rel(r.querySelector('.ari')), t: rel(r.querySelector('.art')) }));
+    const last = R[R.length - 1];
+    if (W < 761) { const X = W - 9; pts.push([X, 0]); run(X, 0, X - 1, last.a.b, 2); return true; }
+    const gut = r => r.i.r <= r.t.l ? (r.i.r + r.t.l) / 2 : (r.t.r + r.i.l) / 2;
+    const behind = [1, 2, 4];
+    const sec = hi.closest('section'), txr = sec ? Math.max(h.r, ...Array.from(sec.querySelectorAll('p,h1')).map(e => { const r = document.createRange(); r.selectNodeContents(e); return Math.max(...Array.from(r.getClientRects()).map(q => q.right - document.querySelector('.s main').getBoundingClientRect().left), 0); })) : h.r;
+    const x0 = Math.min(W - 14, Math.max(h.r + 60, txr + 32));
+    // come in on a slant: from the right if there's room, otherwise across the empty space above the title
+    const dx = Math.max(110, W * 0.16), roomR = W - 6 - x0 >= dx * 0.7;
+    const xs = roomR ? Math.min(W - 6, x0 + dx) : x0 - dx, ym = roomR ? h.t + (h.b - h.t) * 0.5 : Math.max(20, h.t - 4);
+    pts.push([xs, 0]); run(xs, 0, x0, ym, 3); run(x0, ym, x0 - 8, h.b, 4);
+    let x = x0 - 8, y = h.b;
+    // pass the 'Albums' heading on its right so the line never crosses it
+    const alEl = document.querySelector('.alh');
+    if (alEl) { const al = rel(alEl), ax = Math.min(W - 14, Math.max(x, al.r + 40)); run(x, y, ax, al.t - 6, 6); run(ax, al.t - 6, ax - 2, al.b + 8, 2); x = ax - 2; y = al.b + 8; }
+    R.forEach((r, k) => {
+      const g = gut(r);
+      run(x, y, g, r.a.t, 10); x = g; y = r.a.t;
+      if (behind.includes(k)) {
+        const inLeft = r.i.l < g, cx = r.i.l + r.i.w * (inLeft ? 0.72 : 0.28), cy = r.i.t + r.i.h * 0.5;
+        run(x, y, cx, cy, 6); run(cx, cy, g, r.a.b, 6);
+      } else run(x, y, g + 6, r.a.b, 4);
+      x = behind.includes(k) ? g : g + 6; y = r.a.b;
+    });
+    run(x, y, x - 10, Math.min(H - 2, y + 70), 4);
+    return true;
+  }
+  renderVals() { return { uvb: this.state.uvb, ud: this.state.ud, ug: this.state.ug }; }
+}
+
+(function(){const c=new Component();if(c.componentDidMount)c.componentDidMount();})();
+</script>
+</body></html>

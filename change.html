@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why change is never linear · Alex Andronache</title><meta name="description" content="Alex Andronache, visual journalist in London: written work, documentary photography and CV.">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Newsreader:ital,wght@0,400;0,600;1,400&amp;family=Space+Mono:wght@400;700&amp;display=swap">
+<style>
+body{margin:0}
+.s{background:#fbf9f4;color:#111;font-family:Newsreader,Georgia,serif;font-size:20px;line-height:1.5;max-width:1440px;margin:0 auto;overflow:clip}
+a{color:#111}a:focus-visible{outline:4px solid #ff2e93;outline-offset:3px}
+.an{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;margin:0;line-height:.92}
+.mo{font-family:'Space Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+@media (min-width:901px){.mo{font-size:14px}}
+.hd{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px 28px;padding:18px 48px;border-bottom:2px solid #111;position:sticky;top:0;z-index:50;background:#fbf9f4}
+.logo{font-family:Anton,sans-serif;text-transform:uppercase;font-size:28px;text-decoration:none;letter-spacing:.02em}
+.nv{display:flex;gap:6px;flex-wrap:wrap}
+.nb{display:inline-block;min-height:44px;line-height:44px;padding:0 14px;font-family:'Space Mono',monospace;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-bottom:3px solid transparent}
+@media (hover:hover) and (pointer:fine){.nb:hover{border-bottom-color:#111}}
+.cur{border-bottom-color:#ff2e93}
+.sec{padding:72px 48px}
+.gp{display:flex;align-items:flex-end;padding:10px;box-sizing:border-box;width:100%;background-color:#b9b9b9;background-image:radial-gradient(#929292 1px,transparent 1.5px);background-size:6px 6px;font-family:'Space Mono',monospace;font-size:13px;color:#111}
+.fr{position:relative}
+.fr{isolation:isolate}
+.vl{position:relative}
+.vl>*:not(.vline){position:relative;z-index:1}
+.vline{position:absolute;width:12px;z-index:0;pointer-events:none;overflow:visible;transform-origin:top;animation:grow linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+.vline path{fill:none;stroke:#111;stroke-width:3px;stroke-linecap:round;vector-effect:non-scaling-stroke;filter:url(#marker)}
+.vline.red path{stroke:#ff2e93}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.fr.hair{border:1px solid #111}
+.lab{display:inline-block;font-family:'Space Mono',monospace;font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:2px solid #111;padding:2px 10px}
+.btn{display:inline-block;min-height:48px;line-height:48px;padding:0 26px;font-family:Anton,sans-serif;font-size:20px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;background:#111;color:#fbf9f4;border:2px solid #111}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:#ff2e93;border-color:#ff2e93;color:#fff}}
+.mq{background:#111;color:#fbf9f4;overflow:hidden;white-space:nowrap;padding:12px 0;font-family:Anton,sans-serif;font-size:30px;text-transform:uppercase;letter-spacing:.04em}
+.mq div{display:inline-block;animation:marq 28s linear infinite}
+.mq b{color:#ff2e93;font-weight:400;padding:0 22px}
+.mq.red{background:#ff2e93;color:#111}.mq.red b{color:#111}.mq.rev div{animation-direction:reverse}
+.grid>*:nth-child(3n+2){animation-range:entry 8% entry 68%}.grid>*:nth-child(3n+3){animation-range:entry 16% entry 76%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px 36px}
+.ln{border-bottom:2px solid #111;height:40px;font-family:'Space Mono',monospace;font-size:13px;color:#555;display:flex;align-items:flex-end}
+.tile{display:block;text-decoration:none;border:2px solid #111;padding:28px;min-height:230px;position:relative;transition:background .25s,color .25s}
+@media (hover:hover) and (pointer:fine){.tile:hover{background:#111;color:#fbf9f4}}
+.hl{font-family:Newsreader,Georgia,serif;font-weight:600;font-size:28px;line-height:1.2;margin:0 0 8px}
+.ft{border-top:2px solid #111;padding:26px 48px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.skip{position:absolute;left:-9999px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+.collage{position:relative;height:600px}
+.dr{max-width:100%}
+@media (max-width:900px){.hero{grid-template-columns:1fr}.collage{height:480px}}
+@media (max-width:600px){.sec{padding:48px 20px}.hd,.ft{padding-left:20px;padding-right:20px}.mq{font-size:22px}.collage{height:auto;aspect-ratio:1/1}.collage .gp{height:auto!important;aspect-ratio:4/3}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.rv{animation:rise cubic-bezier(.23,1,.32,1) both;animation-timeline:view();animation-range:entry 0% entry 40%}
+.dr path{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 1.6s ease-out .3s forwards}
+@media (prefers-reduced-motion:reduce){.rv,.mq div,.dr path,.vline{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
+.hi{background:linear-gradient(176deg,transparent 0 50%,#ffe500 50% 90%,transparent 90%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .06em}
+.mq{background:#ffe500!important;color:#111!important}.mq b{color:#ff2e93!important}
+.mq.red{background:#ff2e93!important}.mq.red b{color:#111!important}
+.ft{background:#111;color:#fbf9f4;border-top:0!important}.ft a{color:#ffe500}@media (hover:hover) and (pointer:fine){.ft a:hover{color:#ff2e93}}
+.bgp{background:#ff2e93}.bgy{background:#ffe500}
+.bgp .mo,.bgy .mo,.bgp .gp,.bgy .gp{color:#111!important}
+@media (hover:hover) and (pointer:fine){.bgp .btn:hover{background:#ffe500;border-color:#ffe500;color:#111}}
+@media (hover:hover) and (pointer:fine){.bgp a:hover{color:#fbf9f4}}
+.bgp .dr path{stroke:#111}
+.bgp .ln,.bgy .ln{color:#111}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:56px 48px}
+.cover{position:relative;border:2px solid #111;padding:44px 36px 30px;min-height:360px;display:flex;flex-direction:column;justify-content:flex-end;box-sizing:border-box;box-shadow:8px 8px 0 #111}
+.cover.kef{background-color:#fbf9f4;background-image:repeating-linear-gradient(45deg,transparent 0 13px,#111 13px 15px),repeating-linear-gradient(-45deg,transparent 0 13px,#111 13px 15px)}
+.cover.kef .cq,.cover.kef .cby{background:#fbf9f4;align-self:flex-start;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.cover.kef .cq{display:inline;padding:2px 8px;line-height:1.25}
+.cover.dog{background:#ff2e93}
+.cq{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(30px,3.2vw,44px);line-height:1.05;margin:0 0 14px;max-width:16ch}
+.cby{font-family:'Space Mono',monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:0;padding:2px 8px}
+.ctag{position:absolute;top:-14px;left:24px;background:#fff;border:0;font-family:Arial,sans-serif;font-size:15px;padding:3px 10px;transform:rotate(-3deg);box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.who{font-size:16px;margin:0 0 22px;padding-left:12px;border-left:3px solid #ff2e93}
+.elist{list-style:none;margin:0;padding:0;border-top:2px solid #111}
+.erow{display:grid;grid-template-columns:90px 1fr 40px;gap:24px;align-items:start;padding:28px 8px;border-bottom:2px solid #111;text-decoration:none;transition:background .25s}
+@media (hover:hover) and (pointer:fine){.erow:hover{background:#ffe500}}
+.enum{font-size:56px;line-height:.9;color:#ff2e93}
+.et{display:block;font-weight:600;font-size:28px;line-height:1.2;margin:6px 0 8px}
+.ed{display:block;font-size:18px;max-width:760px}
+.arr{font-family:Anton,sans-serif;font-size:36px;line-height:1;transition:transform .25s}
+@media (hover:hover) and (pointer:fine){.erow:hover .arr{transform:translateX(6px)}}
+@media (max-width:600px){.erow{grid-template-columns:1fr;gap:6px}.arr{display:none}.enum{font-size:40px}.et{font-size:23px}.cover{padding:36px 22px 24px;min-height:240px}}
+@media (prefers-reduced-motion:reduce){.erow:hover .arr{transform:none}}
+.art{max-width:720px;margin:0 auto}
+.back{display:inline-block;min-height:44px;line-height:44px;font-family:'Space Mono',monospace;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-bottom:3px solid transparent}
+@media (hover:hover) and (pointer:fine){.back:hover{border-bottom-color:#ff2e93}}
+.ah{font-family:Newsreader,Georgia,serif;font-weight:600;font-size:clamp(36px,4.6vw,60px);line-height:1.08;margin:10px 0 18px;letter-spacing:-.01em}
+.sf{font-style:italic;font-size:24px;line-height:1.4;margin:0 0 22px}
+.byl{display:flex;flex-wrap:wrap;gap:6px 18px;border-top:2px solid #111;border-bottom:2px solid #111;padding:12px 0;margin:0 0 34px}
+.body p{font-size:20px;line-height:1.65;margin:0 0 22px}
+.body>p:first-of-type::first-letter{font-family:Anton,sans-serif;float:left;font-size:92px;line-height:.8;padding:8px 12px 0 0;color:#ff2e93}
+.body h2{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:34px;line-height:1;margin:46px 0 18px}
+.pq{margin:40px 0;padding:6px 0 6px 24px;border-left:8px solid #ff2e93}
+.pq p{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(30px,3.4vw,42px);line-height:1.05;margin:0 0 10px!important}
+.pq cite{font-family:'Space Mono',monospace;font-style:normal;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.orig{background:#ffe500;padding:16px 20px;font-size:17px;margin:0 0 34px}
+.endbox{border-top:2px solid #111;margin-top:40px;padding-top:26px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
+.dl{font-weight:600}
+.nxt{display:block;text-decoration:none;border:2px solid #111;padding:26px 28px;margin-top:40px;background:#fbf9f4;box-shadow:8px 8px 0 #111;transition:transform .2s,box-shadow .2s}
+@media (hover:hover) and (pointer:fine){.nxt:hover{transform:translate(-3px,-3px);box-shadow:11px 11px 0 #111}}
+.nxt .hl{margin:6px 0 0}
+.cover{position:relative;border:2px solid #111;padding:44px 36px 30px;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;box-sizing:border-box;box-shadow:8px 8px 0 #111;margin:0 0 40px}
+.cover.kef{background-color:#fbf9f4;background-image:repeating-linear-gradient(45deg,transparent 0 13px,#111 13px 15px),repeating-linear-gradient(-45deg,transparent 0 13px,#111 13px 15px)}
+.cover.kef .cq,.cover.kef .cby{background:#fbf9f4;align-self:flex-start;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.cover.kef .cq{display:inline;padding:2px 8px;line-height:1.25}
+.cover.dog{background:#ff2e93}
+.cq{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(30px,3.2vw,44px);line-height:1.05;margin:0 0 14px;max-width:16ch}
+.cby{font-family:'Space Mono',monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:0;padding:2px 8px}
+.ctag{position:absolute;top:-14px;left:24px;background:#fff;font-family:Arial,sans-serif;font-size:15px;padding:3px 10px;transform:rotate(-3deg);box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.who{font-size:17px;margin:0 0 34px;padding:4px 0 4px 14px;border-left:3px solid #ff2e93}
+@media (max-width:600px){.body p{font-size:19px}.sf{font-size:21px}.body>p:first-of-type::first-letter{font-size:72px}.cover{padding:36px 22px 24px;min-height:240px}}
+.logo{transition:color .2s}@media (hover:hover) and (pointer:fine){.logo:hover{color:#ff2e93}}
+.navt{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.burger{display:none}
+@media (max-width:760px){
+.hd{flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.burger{display:flex;flex-direction:column;justify-content:center;gap:6px;width:48px;height:48px;margin-left:auto;cursor:pointer;border:2px solid #111;background:#ffe500;box-sizing:border-box;padding:0 10px}
+.burger span{display:block;height:3px;background:#111;border-radius:2px;transition:transform .2s cubic-bezier(.23,1,.32,1),opacity .15s}
+.navt:checked+.burger{background:#ff2e93}
+.navt:checked+.burger span:nth-child(1){transform:translateY(9px) rotate(45deg)}
+.navt:checked+.burger span:nth-child(2){opacity:0}
+.navt:checked+.burger span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+.navt:focus-visible+.burger{outline:4px solid #ff2e93;outline-offset:3px}
+.nv{display:none;width:100%;flex-direction:column;gap:0;border-top:2px solid #111;margin-top:4px}
+.navt:checked~.nv{display:flex}
+.nv .nb{min-height:52px;line-height:52px;font-size:15px;border-bottom:1px solid #111;padding:0 4px}
+.nv .nb.cur{color:#ff2e93;border-bottom-color:#111}
+}
+@media (max-width:760px) and (prefers-reduced-motion:reduce){.burger span{transition:none}}
+
+.zoom img{cursor:zoom-in}
+.zoom img:focus-visible{outline:4px solid #ff2e93;outline-offset:3px}
+.lbx{position:fixed;inset:0;z-index:1000;background:#111;display:flex;align-items:center;justify-content:center;padding:64px 84px 28px;box-sizing:border-box;cursor:zoom-out}
+.lbx[hidden]{display:none}
+.lbx figure{margin:0;max-width:min(1300px,100%);max-height:100%;display:flex;flex-direction:column;align-items:center;cursor:zoom-out}
+.lbx img{display:block;max-width:100%;max-height:calc(100vh - 170px);width:auto;height:auto;border:2px solid #fbf9f4;cursor:default;animation:lbin .22s cubic-bezier(.23,1,.32,1)}
+.lbx figcaption{color:#fbf9f4;font-family:Newsreader,Georgia,serif;font-size:17px;line-height:1.4;margin-top:14px;text-align:center;max-width:760px;display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:center}
+.lbx figcaption .mo{color:#ffe500}.lbx figcaption a{color:#ffe500}
+.lbx-c{font-family:'Space Mono',monospace;font-size:13px;letter-spacing:.1em;color:#ddd;margin-top:8px}
+.lbx button{position:absolute;width:52px;height:52px;border:2px solid #fbf9f4;background:#111;color:#fbf9f4;font-family:Anton,sans-serif;font-size:26px;line-height:1;cursor:pointer;transition:background .15s,color .15s}
+@media (hover:hover) and (pointer:fine){.lbx button:hover{background:#ff2e93;color:#111}}.lbx button:focus-visible{outline:4px solid #ffe500;outline-offset:3px}
+.lbx-x{top:12px;right:16px;background:#ff2e93!important;color:#111!important;font-size:32px!important}
+.lbx-a{top:50%;margin-top:-26px}.lbx-p{left:16px}.lbx-n{right:16px}
+.lbx.one .lbx-a{display:none}
+@media (max-width:600px){.lbx{padding:64px 12px 84px}.lbx-a{top:auto;bottom:16px;margin:0}.lbx-p{left:calc(50% - 64px)}.lbx-n{right:calc(50% - 64px)}}
+@keyframes lbin{from{opacity:0;transform:scale(.98)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.lbx img{animation:none}}
+
+.mstories{--w:min(1344px,calc(100vw - 96px));width:var(--w);margin-left:calc(50% - var(--w) / 2);margin-top:64px;border-top:2px solid #111;padding-top:24px}
+.msh{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}
+.msh .an{font-size:40px}
+.msb{display:flex;gap:10px}
+.msb button{width:52px;height:52px;border:2px solid #111;background:#fbf9f4;font-family:Anton,sans-serif;font-size:24px;line-height:1;cursor:pointer;box-shadow:3px 3px 0 #111;transition:transform .15s,box-shadow .15s,background .15s}
+@media (hover:hover) and (pointer:fine){.msb button:hover{background:#ff2e93}}.msb button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #111}
+.msb button:focus-visible{outline:4px solid #ff2e93;outline-offset:3px}
+.mtrack{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 12px 18px 2px;scrollbar-width:none;overscroll-behavior-x:contain}
+.mtrack::-webkit-scrollbar{display:none}
+.mcard{flex:0 0 calc(30% - 14px);scroll-snap-align:start;box-sizing:border-box;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;text-decoration:none;color:#111;background:#fbf9f4;border:2px solid #111;border-top:8px solid #ff2e93;padding:22px 24px 20px;box-shadow:6px 6px 0 #111;transition:transform .2s cubic-bezier(.23,1,.32,1),box-shadow .2s cubic-bezier(.23,1,.32,1),background .2s}
+@media (hover:hover) and (pointer:fine){.mcard:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 #111;background:#ffe500}}
+.mcard .hl{font-size:24px;margin:0}
+.mcard .mo{font-size:13px}
+.mcard .mgo{font-family:'Space Mono',monospace;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+@media (max-width:900px){.mcard{flex-basis:calc(45% - 10px)}}
+@media (max-width:600px){.mstories{--w:calc(100vw - 40px)}.mcard{flex-basis:82%}.msh .an{font-size:30px}}
+@media (prefers-reduced-motion:reduce){.mcard,.msb button{transition:none}.mtrack{scroll-behavior:auto}}
+.cwarn{margin:0 0 34px;padding:12px 0 12px 18px;border-left:6px solid #ff2e93;font-size:18px;line-height:1.45;font-weight:600}
+.cwarn .mo{display:block;color:#ff2e93;font-weight:700;margin-bottom:4px}
+.cover.sptc{min-height:480px}.cover.sptc img{object-position:30% 50%}
+
+.logo{position:relative;display:inline-block}
+.ldd{position:absolute;pointer-events:none;overflow:visible}
+.ldd.b{left:calc(100% + 3px);top:-12px;width:26px;height:26px}
+.ldd.s{left:-24px;top:-13px;width:19px;height:19px}
+.ldd.u{left:-2px;bottom:-8px;width:calc(100% + 4px);height:9px}
+.ldd path{fill:none;stroke:#ff2e93;stroke-width:2.5px;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .3s cubic-bezier(.23,1,.32,1)}
+.ldd.u path{stroke-width:3px}
+.ldd path{opacity:0}@media (hover:hover) and (pointer:fine){.logo:hover .ldd path{stroke-dashoffset:0;opacity:1}}
+@media (hover:hover) and (pointer:fine){.logo:hover .ldd.b path:nth-child(2){transition-delay:.06s}}@media (hover:hover) and (pointer:fine){.logo:hover .ldd.b path:nth-child(3){transition-delay:.12s}}
+@media (hover:hover) and (pointer:fine){.logo:hover .ldd.u path{transition:stroke-dashoffset .5s cubic-bezier(.23,1,.32,1) .05s}}
+@media (hover:hover) and (pointer:fine){.logo:hover .ldd.s path{transition-delay:.15s}}
+@media (max-width:760px){.ldd.s{display:none}}
+.ldd path{filter:url(#lcray);stroke-width:3.4px!important}
+.ldd.s path{stroke:#2b3fd6}.ldd.b path{stroke:#2b3fd6}.ldd.u path{stroke:#ff2e93;stroke-width:4px!important}
+@media (prefers-reduced-motion:reduce){.ldd path{transition:none}}
+
+/* more stories: three cards in a row, no sideways scrolling */
+.mtrack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;overflow:visible;padding:0 8px 8px 0;scroll-snap-type:none}
+.mtrack .mcard{flex:none;min-height:220px}
+.msall{font-family:'Space Mono',monospace;font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:#111;border-bottom:3px solid #ff2e93;padding:10px 0 4px}
+@media (hover:hover) and (pointer:fine){.msall:hover{color:#ff2e93}}
+@media (max-width:900px){.mtrack{grid-template-columns:minmax(0,1fr);gap:20px}.mtrack .mcard{min-height:0}}
+/* reading progress */
+.rprog{position:fixed;left:0;top:0;width:100%;height:4px;background:#ff2e93;transform-origin:0 50%;transform:scaleX(0);z-index:60;pointer-events:none}
+/* pull quote: a crayon line draws under it once you reach it */
+.pq .pqu{display:block;width:min(420px,90%);height:14px;margin:-2px 0 12px;overflow:visible}
+.pq .pqu path{fill:none;stroke:#ff2e93;stroke-width:5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;filter:url(#marker);transition:stroke-dashoffset .9s cubic-bezier(.45,0,.25,1) .1s}
+.pq.on .pqu path{stroke-dashoffset:0}
+@media (prefers-reduced-motion:reduce){.pq .pqu path{transition:none;stroke-dashoffset:0}}
+
+/* motion polish: things are just there (no fade-up on scroll), buttons press, banner calms on hover */
+.rv{animation:none!important;opacity:1!important;transform:none!important}
+.btn{transition:background-color .2s ease,border-color .2s ease,color .2s ease,scale .16s cubic-bezier(.23,1,.32,1)}
+.btn:active{scale:.97}
+.mq div{animation-duration:40s!important}
+@media (hover:hover) and (pointer:fine){.mq:hover div{animation-play-state:paused}}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:active{scale:1}}
+</style>
+</head><body>
+<div class="s"><svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="marker" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="n"></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5"></feDisplacementMap></filter></defs></svg><a class="skip" href="#main">Skip to content</a><header class="hd"><svg width="0" height="0" aria-hidden="true" style="position:absolute"><filter id="lcray" filterUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="60"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="9" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -2.6 0 0 0 2.1" result="a"/><feComposite in="SourceGraphic" in2="a" operator="in" result="g"/><feDisplacementMap in="g" in2="n" scale="1.6"/></filter></svg><a class="logo" href="index.html">Alex Andronache<svg class="ldd s" viewBox="0 0 20 20" aria-hidden="true"><path pathLength="1" d="M10 2 L10 18 M2 10 L18 10 M4.5 4.5 L15.5 15.5 M15.5 4.5 L4.5 15.5"/></svg><svg class="ldd b" viewBox="0 0 30 30" aria-hidden="true"><path pathLength="1" d="M3 22 L13 13"/><path pathLength="1" d="M5 28 L19 26"/><path pathLength="1" d="M2 14 Q4 8 3 2"/></svg><svg class="ldd u" viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 Q 20 1 40 6 T 80 6 T 120 6 T 160 6 T 198 5"/></svg></a><input type="checkbox" id="navt" class="navt" aria-label="Open menu"><label for="navt" class="burger" aria-hidden="true"><span></span><span></span><span></span></label><nav class="nv" aria-label="Main"><a class="nb" href="index.html">Home</a><a class="nb cur" href="work.html" aria-current="page">Written work</a><a class="nb" href="photography.html">Photography</a><a class="nb" href="about.html">About</a><a class="nb" href="contact.html">Contact</a></nav></header><main id="main"><div class="rprog" aria-hidden="true"></div><section class="sec"><div class="art">
+<a class="back" href="work.html">← All written work</a>
+<p class="mo" style="margin:22px 0 0">Essay · Social movements · 6 min read</p>
+<h1 class="ah">Why change is never linear: social movements and the long road to progress</h1>
+<p class="sf">From the suffragettes and the French Revolution to #MeToo and the end of apartheid: why lasting change comes in waves, not in one big moment.</p>
+<div class="byl mo"><span>By Alex Andronache</span><span>Written for my BA Journalism at City, University of London</span></div>
+<div class="body"><p>Social and political change rarely happens as one big, straightforward event. Movements might get attention quickly, but actual, lasting change usually takes a lot more time. Most of the time, change is slow, unpredictable, and happens in stages. Some movements, like #MeToo or the end of apartheid in South Africa, seem to happen fast, but they are usually built on years of work behind the scenes. In contrast, other changes, like the feminist suffrage movement or the French Revolution, took decades and faced setbacks. Looking at these examples side by side shows that the pace and shape of change depends on history, politics and technology.</p><p>Change often starts with protests or public anger, but it usually moves forward through law, culture, and institutions. The feminist suffrage movement shows this clearly - people often focus on the British suffragettes in the early 1900s, especially the Women’s Social and Political Union (WSPU), but the roots of the movement go back much further. In 1792, Mary Wollstonecraft wrote "A Vindication of the Rights of Woman," calling for women to be treated as rational citizens (Wollstonecraft, 1792). Her ideas were mostly ignored by the political leaders of the time. Even when the movement became more visible in the early 20th century, with hunger strikes and protests, change came slowly. In the UK, some women got the vote in 1918, but full equality wasn’t granted until 1928 (BBC, 2018). The US followed a similar path, with the 19th Amendment passed in 1920. In Switzerland, full voting rights for women only came in 1971. According to Offen (2000), the feminist struggle was full of interruptions from wars and internal divisions, showing how uneven the path to progress can be. However, even when laws change, that doesn't always mean real equality. After women got the vote, they still faced pressure to stay in traditional roles. Women were expected to focus on family and appearance, not public life (Evans, 2015). As Caine (2013) points out, each generation of feminists has had to restart the fight in new ways. Today, issues like the gender pay gap and violence against women show that the fight isn’t over. Change hasn’t followed a straight line, it comes in waves, not in a single moment.</p><blockquote class="pq"><p>Change hasn’t followed a straight line, it comes in waves, not in a single moment.</p><svg class="pqu" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9 C40 6 80 5 120 6 C170 7 220 9 297 5"/></svg><cite>From the essay</cite></blockquote><p>The French Revolution is another example. It’s often seen as a dramatic break from monarchy to democracy, but it was actually a long and messy process. The revolution started in 1789 and did get rid of the old system, declaring ideals like liberty and equality, but it quickly got chaotic. The Reign of Terror in 1793–94 led to thousands of executions, and the revolution eventually made way for Napoleon, who became a dictator in 1804 - as historian Simon Schama puts it, "the Revolution devoured its own children" (Schama, 1989). Still, the French Revolution planted ideas that lasted. The Declaration of the Rights of Man influenced many later democracies, and it inspired movements in places like Haiti and Latin America. The Enlightenment values behind it, like popular power and legal fairness, took a long time to fully take hold (Hunt, 2007). Even though the revolution seemed quick, the real changes happened over many decades.</p><p>Some movements do seem faster. In the digital age, campaigns can go viral and spark action overnight; the #MeToo movement is one example. It exploded online in 2017 after people spoke out about Harvey Weinstein and in just months, powerful men lost their jobs and industries were forced to respond. However, the phrase "Me Too" was first coined by activist Tarana Burke in 2006, therefore even this fast-looking change had slow beginnings (Burke, 2020). Conversely, #MeToo also hasn’t solved everything. Gilmore (2023) explains how the movement helped people believe women more, but the focus was often on white, Western celebrities and many women of colour and working-class women were left out. Furthermore, while some laws changed, other systems, like courts or education, were actually slow in producing real change. Gill and Orgad (2018) say that #MeToo shifted the way we talk about abuse, but real protection still depends on deeper, slower reform.</p><p>Apartheid in South Africa also ended quickly on the surface. Nelson Mandela was freed in 1990, and by 1994, South Africa held its first democratic election, but the African National Congress had been fighting since the 1950s. The Soweto Uprising in 1976 and international pressure in the 1980s helped build the moment; as Mandela said, "I was not a messiah, but an ordinary man who had become a leader because of extraordinary circumstances" (Mandela, 1995). Ending apartheid seemed quick, but it was built on decades of work. Even now, South Africa struggles with racial inequality, housing problems, and violence and just ending racist laws didn’t fix everything. Seekings and Nattrass (2005) argue that deep economic and social divisions still affect people’s lives - again, we see how real change takes time, even when a movement appears to succeed fast.</p><p>The Black Lives Matter (BLM) movement shows a similar pattern. After George Floyd was killed by police in 2020, millions protested worldwide and it looked like a turning point. However, BLM had started in 2013 after the killing of Trayvon Martin. According to Joseph-Salisbury et al. (2021), UK protests showed that racism here wasn’t just a US issue and police racism and inequality are just as real in Britain. Still, as Bremner (2022) points out, the media often talked about racism in abstract terms, avoiding real conversations about institutions. This kind of language makes it harder to push for proper change. Some successes happened fast, like taking down statues and changing public messaging (Senior, 2020), but long-term issues like policing and inequality are still there. Black women, in particular, remain underrepresented in these conversations (Joseph-Salisbury et al., 2021). This reinforces the idea that movements might grab attention quickly but take years to reach their goals. As Tilly (2004) writes, political movements work by building up "repertoires of contention" - a mix of tactics and ideas that grow over time. This explains why feminism and civil rights keep reappearing, because they are always adapting to new challenges.</p><p>In conclusion, while moments of rapid change do exist, they are exceptions rather than the rule, and even then, they tend to build on longer histories. Change is not just a product of events but of endurance, negotiation, and recalibration - it is rarely straightforward. As demonstrated by the feminist suffrage movement and the French Revolution, meaningful societal shifts often follow unpredictable, uneven paths, requiring ongoing efforts. Ultimately, whether slow or fast, change is always more complex than it first appears.</p></div>
+<div class="endbox"><a class="btn" href="assets/80d904cb6ea3303f795c2b39d6ce9c60.pdf" download="Alex-Andronache-change-is-never-linear.pdf">Download PDF</a><span style="font-size:17px">Prefer the original document? The full reference list is in the PDF.</span></div>
+<section class="mstories" aria-label="More stories"><div class="msh"><h2 class="an">More stories</h2><a class="msall" href="work.html">All written work →</a></div><div class="mtrack"><a class="mcard" href="keffiyeh.html"><span class="mo">Feature · Fashion &amp; politics</span><p class="hl">How Gen Z turned the keffiyeh into a statement of solidarity, and style</p><span class="mgo">Read →</span></a><a class="mcard" href="rescue.html"><span class="mo">Feature · Human interest</span><p class="hl">Why rescuing a dog felt like the most ordinary choice Adam ever made</p><span class="mgo">Read →</span></a><a class="mcard" href="famine.html"><span class="mo">Long read · Politics &amp; press</span><p class="hl">Famine and a free press: is a free press enough to stop people starving?</p><span class="mgo">Read →</span></a><a class="mcard" href="newsroom.html"><span class="mo">Essay · Media history</span><p class="hl">Breaking into the newsroom: women journalists of the 1920s and 1930s</p><span class="mgo">Read →</span></a><a class="mcard" href="gatekeeping.html"><span class="mo">Essay · Media &amp; power</span><p class="hl">Who decides what we see? Gatekeeping, algorithms and the Israel-Gaza war</p><span class="mgo">Read →</span></a><a class="mcard" href="framing.html"><span class="mo">Essay · Photojournalism</span><p class="hl">Visual framing: how photojournalists document Gaza</p><span class="mgo">Read →</span></a><a class="mcard" href="sport.html"><span class="mo">Comment · Sport &amp; gender</span><p class="hl">Views are up. Respect isn’t.</p><span class="mgo">Read →</span></a><a class="mcard" href="court.html"><span class="mo">Court report · News</span><p class="hl">Palestine protester denies assaulting police as court hears bodycam evidence</p><span class="mgo">Read →</span></a></div></section>
+</div></section></main>
+<footer class="ft"><span class="mo">© 2026 Alex Andronache · Visual journalist</span><span class="mo"><a href="mailto:alexandronache57@yahoo.com?subject=Hi%20Alex" target="_blank" rel="noopener">Email</a> · <a href="https://www.instagram.com/alexandronachevis/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.linkedin.com/in/alexmariaandronache" target="_blank" rel="noopener">LinkedIn</a> · <a href="assets/Alex-Andronache-CV.pdf" download="Alex-Andronache-CV.pdf" target="_blank" rel="noopener">CV</a></span></footer></div>
+
+<script>
+class DCLogic{constructor(){this.state=this.state||{};}
+setState(o){Object.assign(this.state,o);document.querySelectorAll('[data-bind]').forEach(el=>{JSON.parse(el.dataset.bind).forEach(([a,t])=>el.setAttribute(a,t.replace(/\{\{\s*(\w+)\s*\}\}/g,(_,k)=>this.state[k]??'')));});}}
+</script>
+<script>
+
+class Component extends DCLogic {
+  componentDidMount() { this.extras(); }
+  componentWillUnmount() { if (this.onProg) { window.removeEventListener('scroll', this.onProg); window.removeEventListener('resize', this.onProg); } if (this.pqo) this.pqo.disconnect(); }
+  extras() {
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // click a photo to see it big, then flick through the rest without closing
+    const imgs = Array.from(document.querySelectorAll('.s .zoom img'));
+    const ord = im => { const f = im.closest('figure'); return f && f.style.order ? parseInt(f.style.order, 10) : 0; };
+    imgs.sort((a, b) => ord(a) - ord(b));
+    if (imgs.length && !document.querySelector('.lbx')) {
+      const box = document.createElement('div');
+      box.className = 'lbx'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'Photo viewer'); box.hidden = true;
+      box.innerHTML = '<button class="lbx-x" type="button" aria-label="Close">×</button>'
+        + '<button class="lbx-a lbx-p" type="button" aria-label="Previous photo">←</button><button class="lbx-a lbx-n" type="button" aria-label="Next photo">→</button>'
+        + '<figure><img alt=""><figcaption></figcaption><span class="lbx-c"></span></figure>';
+      document.body.appendChild(box);
+      const bi = box.querySelector('img'), bc = box.querySelector('figcaption'), bx = box.querySelector('.lbx-x'), cnt = box.querySelector('.lbx-c');
+      if (imgs.length < 2) box.classList.add('one');
+      let last = null, cur = 0;
+      const show = i => {
+        cur = (i + imgs.length) % imgs.length; const im = imgs[cur];
+        bi.src = im.currentSrc || im.src; bi.alt = im.alt;
+        const fc = im.closest('figure') && im.closest('figure').querySelector('figcaption');
+        bc.innerHTML = fc ? fc.innerHTML : '';
+        cnt.textContent = imgs.length > 1 ? (cur + 1) + ' / ' + imgs.length : '';
+      };
+      const close = () => { box.hidden = true; document.documentElement.style.overflow = ''; if (last) last.focus(); };
+      box.querySelector('.lbx-p').addEventListener('click', e => { e.stopPropagation(); show(cur - 1); });
+      box.querySelector('.lbx-n').addEventListener('click', e => { e.stopPropagation(); show(cur + 1); });
+      box.addEventListener('click', e => { if (e.target === box || e.target === bx || e.target.tagName === 'FIGURE') close(); });
+      document.addEventListener('keydown', e => {
+        if (box.hidden) return;
+        if (e.key === 'Escape') close();
+        else if (e.key === 'ArrowRight' && imgs.length > 1) show(cur + 1);
+        else if (e.key === 'ArrowLeft' && imgs.length > 1) show(cur - 1);
+      });
+      let sx = null;
+      box.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passive: true });
+      box.addEventListener('touchend', e => { if (sx === null || imgs.length < 2) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); sx = null; });
+      imgs.forEach((im, i) => {
+        im.setAttribute('tabindex', '0'); im.setAttribute('role', 'button');
+        im.setAttribute('aria-label', 'Open photo: ' + (im.alt || 'photo'));
+        const open = () => { last = im; show(i); box.hidden = false; document.documentElement.style.overflow = 'hidden'; bx.focus(); };
+        im.addEventListener('click', open);
+        im.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+      });
+    }
+    // more stories: three other pieces, picked at random for each visit
+    const tr = document.querySelector('.mtrack');
+    if (tr && !tr.dataset.ready) {
+      tr.dataset.ready = '1';
+      const cards = Array.from(tr.children);
+      for (let i = cards.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [cards[i], cards[j]] = [cards[j], cards[i]]; }
+      cards.forEach((c, i) => { if (i < 3) tr.appendChild(c); else c.remove(); });
+    }
+    // reading progress line along the top
+    const bar = document.querySelector('.rprog'), art = document.querySelector('main article') || document.querySelector('main');
+    if (bar && art) {
+      let raf = 0;
+      const upd = () => { raf = 0; const r = art.getBoundingClientRect(), h = r.height - window.innerHeight; const p = h > 0 ? Math.min(1, Math.max(0, -r.top / h)) : 1; bar.style.transform = 'scaleX(' + p.toFixed(4) + ')'; };
+      this.onProg = () => { if (!raf) raf = requestAnimationFrame(upd); };
+      window.addEventListener('scroll', this.onProg, { passive: true }); window.addEventListener('resize', this.onProg); upd();
+    }
+    // pull quote underline draws once when it comes into view
+    const pq = document.querySelector('.pq');
+    if (pq) {
+      if (reduce || !window.IntersectionObserver) pq.classList.add('on');
+      else { this.pqo = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { pq.classList.add('on'); this.pqo.disconnect(); } }), { rootMargin: '0px 0px -25% 0px' }); this.pqo.observe(pq); }
+    }
+  }
+  renderVals(){ return {}; }
+}
+
+(function(){const c=new Component();if(c.componentDidMount)c.componentDidMount();})();
+</script>
+</body></html>

@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Famine and a free press · Alex Andronache</title><meta name="description" content="Alex Andronache, visual journalist in London: written work, documentary photography and CV.">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Newsreader:ital,wght@0,400;0,600;1,400&amp;family=Space+Mono:wght@400;700&amp;display=swap">
+<style>
+body{margin:0}
+.s{background:#fbf9f4;color:#111;font-family:Newsreader,Georgia,serif;font-size:20px;line-height:1.5;max-width:1440px;margin:0 auto;overflow:clip}
+a{color:#111}a:focus-visible{outline:4px solid #ff2e93;outline-offset:3px}
+.an{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;margin:0;line-height:.92}
+.mo{font-family:'Space Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+@media (min-width:901px){.mo{font-size:14px}}
+.hd{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px 28px;padding:18px 48px;border-bottom:2px solid #111;position:sticky;top:0;z-index:50;background:#fbf9f4}
+.logo{font-family:Anton,sans-serif;text-transform:uppercase;font-size:28px;text-decoration:none;letter-spacing:.02em}
+.nv{display:flex;gap:6px;flex-wrap:wrap}
+.nb{display:inline-block;min-height:44px;line-height:44px;padding:0 14px;font-family:'Space Mono',monospace;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-bottom:3px solid transparent}
+@media (hover:hover) and (pointer:fine){.nb:hover{border-bottom-color:#111}}
+.cur{border-bottom-color:#ff2e93}
+.sec{padding:72px 48px}
+.gp{display:flex;align-items:flex-end;padding:10px;box-sizing:border-box;width:100%;background-color:#b9b9b9;background-image:radial-gradient(#929292 1px,transparent 1.5px);background-size:6px 6px;font-family:'Space Mono',monospace;font-size:13px;color:#111}
+.fr{position:relative}
+.fr{isolation:isolate}
+.vl{position:relative}
+.vl>*:not(.vline){position:relative;z-index:1}
+.vline{position:absolute;width:12px;z-index:0;pointer-events:none;overflow:visible;transform-origin:top;animation:grow linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+.vline path{fill:none;stroke:#111;stroke-width:3px;stroke-linecap:round;vector-effect:non-scaling-stroke;filter:url(#marker)}
+.vline.red path{stroke:#ff2e93}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.fr.hair{border:1px solid #111}
+.lab{display:inline-block;font-family:'Space Mono',monospace;font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:2px solid #111;padding:2px 10px}
+.btn{display:inline-block;min-height:48px;line-height:48px;padding:0 26px;font-family:Anton,sans-serif;font-size:20px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;background:#111;color:#fbf9f4;border:2px solid #111}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:#ff2e93;border-color:#ff2e93;color:#fff}}
+.mq{background:#111;color:#fbf9f4;overflow:hidden;white-space:nowrap;padding:12px 0;font-family:Anton,sans-serif;font-size:30px;text-transform:uppercase;letter-spacing:.04em}
+.mq div{display:inline-block;animation:marq 28s linear infinite}
+.mq b{color:#ff2e93;font-weight:400;padding:0 22px}
+.mq.red{background:#ff2e93;color:#111}.mq.red b{color:#111}.mq.rev div{animation-direction:reverse}
+.grid>*:nth-child(3n+2){animation-range:entry 8% entry 68%}.grid>*:nth-child(3n+3){animation-range:entry 16% entry 76%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px 36px}
+.ln{border-bottom:2px solid #111;height:40px;font-family:'Space Mono',monospace;font-size:13px;color:#555;display:flex;align-items:flex-end}
+.tile{display:block;text-decoration:none;border:2px solid #111;padding:28px;min-height:230px;position:relative;transition:background .25s,color .25s}
+@media (hover:hover) and (pointer:fine){.tile:hover{background:#111;color:#fbf9f4}}
+.hl{font-family:Newsreader,Georgia,serif;font-weight:600;font-size:28px;line-height:1.2;margin:0 0 8px}
+.ft{border-top:2px solid #111;padding:26px 48px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.skip{position:absolute;left:-9999px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+.collage{position:relative;height:600px}
+.dr{max-width:100%}
+@media (max-width:900px){.hero{grid-template-columns:1fr}.collage{height:480px}}
+@media (max-width:600px){.sec{padding:48px 20px}.hd,.ft{padding-left:20px;padding-right:20px}.mq{font-size:22px}.collage{height:auto;aspect-ratio:1/1}.collage .gp{height:auto!important;aspect-ratio:4/3}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.rv{animation:rise cubic-bezier(.23,1,.32,1) both;animation-timeline:view();animation-range:entry 0% entry 40%}
+.dr path{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 1.6s ease-out .3s forwards}
+@media (prefers-reduced-motion:reduce){.rv,.mq div,.dr path,.vline{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
+.hi{background:linear-gradient(176deg,transparent 0 50%,#ffe500 50% 90%,transparent 90%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .06em}
+.mq{background:#ffe500!important;color:#111!important}.mq b{color:#ff2e93!important}
+.mq.red{background:#ff2e93!important}.mq.red b{color:#111!important}
+.ft{background:#111;color:#fbf9f4;border-top:0!important}.ft a{color:#ffe500}@media (hover:hover) and (pointer:fine){.ft a:hover{color:#ff2e93}}
+.bgp{background:#ff2e93}.bgy{background:#ffe500}
+.bgp .mo,.bgy .mo,.bgp .gp,.bgy .gp{color:#111!important}
+@media (hover:hover) and (pointer:fine){.bgp .btn:hover{background:#ffe500;border-color:#ffe500;color:#111}}
+@media (hover:hover) and (pointer:fine){.bgp a:hover{color:#fbf9f4}}
+.bgp .dr path{stroke:#111}
+.bgp .ln,.bgy .ln{color:#111}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:56px 48px}
+.cover{position:relative;border:2px solid #111;padding:44px 36px 30px;min-height:360px;display:flex;flex-direction:column;justify-content:flex-end;box-sizing:border-box;box-shadow:8px 8px 0 #111}
+.cover.kef{background-color:#fbf9f4;background-image:repeating-linear-gradient(45deg,transparent 0 13px,#111 13px 15px),repeating-linear-gradient(-45deg,transparent 0 13px,#111 13px 15px)}
+.cover.kef .cq,.cover.kef .cby{background:#fbf9f4;align-self:flex-start;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.cover.kef .cq{display:inline;padding:2px 8px;line-height:1.25}
+.cover.dog{background:#ff2e93}
+.cq{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(30px,3.2vw,44px);line-height:1.05;margin:0 0 14px;max-width:16ch}
+.cby{font-family:'Space Mono',monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:0;padding:2px 8px}
+.ctag{position:absolute;top:-14px;left:24px;background:#fff;border:0;font-family:Arial,sans-serif;font-size:15px;padding:3px 10px;transform:rotate(-3deg);box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.who{font-size:16px;margin:0 0 22px;padding-left:12px;border-left:3px solid #ff2e93}
+.elist{list-style:none;margin:0;padding:0;border-top:2px solid #111}
+.erow{display:grid;grid-template-columns:90px 1fr 40px;gap:24px;align-items:start;padding:28px 8px;border-bottom:2px solid #111;text-decoration:none;transition:background .25s}
+@media (hover:hover) and (pointer:fine){.erow:hover{background:#ffe500}}
+.enum{font-size:56px;line-height:.9;color:#ff2e93}
+.et{display:block;font-weight:600;font-size:28px;line-height:1.2;margin:6px 0 8px}
+.ed{display:block;font-size:18px;max-width:760px}
+.arr{font-family:Anton,sans-serif;font-size:36px;line-height:1;transition:transform .25s}
+@media (hover:hover) and (pointer:fine){.erow:hover .arr{transform:translateX(6px)}}
+@media (max-width:600px){.erow{grid-template-columns:1fr;gap:6px}.arr{display:none}.enum{font-size:40px}.et{font-size:23px}.cover{padding:36px 22px 24px;min-height:240px}}
+@media (prefers-reduced-motion:reduce){.erow:hover .arr{transform:none}}
+.art{max-width:720px;margin:0 auto}
+.back{display:inline-block;min-height:44px;line-height:44px;font-family:'Space Mono',monospace;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-bottom:3px solid transparent}
+@media (hover:hover) and (pointer:fine){.back:hover{border-bottom-color:#ff2e93}}
+.ah{font-family:Newsreader,Georgia,serif;font-weight:600;font-size:clamp(36px,4.6vw,60px);line-height:1.08;margin:10px 0 18px;letter-spacing:-.01em}
+.sf{font-style:italic;font-size:24px;line-height:1.4;margin:0 0 22px}
+.byl{display:flex;flex-wrap:wrap;gap:6px 18px;border-top:2px solid #111;border-bottom:2px solid #111;padding:12px 0;margin:0 0 34px}
+.body p{font-size:20px;line-height:1.65;margin:0 0 22px}
+.body>p:first-of-type::first-letter{font-family:Anton,sans-serif;float:left;font-size:92px;line-height:.8;padding:8px 12px 0 0;color:#ff2e93}
+.body h2{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:34px;line-height:1;margin:46px 0 18px}
+.pq{margin:40px 0;padding:6px 0 6px 24px;border-left:8px solid #ff2e93}
+.pq p{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(30px,3.4vw,42px);line-height:1.05;margin:0 0 10px!important}
+.pq cite{font-family:'Space Mono',monospace;font-style:normal;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.orig{background:#ffe500;padding:16px 20px;font-size:17px;margin:0 0 34px}
+.endbox{border-top:2px solid #111;margin-top:40px;padding-top:26px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
+.dl{font-weight:600}
+.nxt{display:block;text-decoration:none;border:2px solid #111;padding:26px 28px;margin-top:40px;background:#fbf9f4;box-shadow:8px 8px 0 #111;transition:transform .2s,box-shadow .2s}
+@media (hover:hover) and (pointer:fine){.nxt:hover{transform:translate(-3px,-3px);box-shadow:11px 11px 0 #111}}
+.nxt .hl{margin:6px 0 0}
+.cover{position:relative;border:2px solid #111;padding:44px 36px 30px;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;box-sizing:border-box;box-shadow:8px 8px 0 #111;margin:0 0 40px}
+.cover.kef{background-color:#fbf9f4;background-image:repeating-linear-gradient(45deg,transparent 0 13px,#111 13px 15px),repeating-linear-gradient(-45deg,transparent 0 13px,#111 13px 15px)}
+.cover.kef .cq,.cover.kef .cby{background:#fbf9f4;align-self:flex-start;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.cover.kef .cq{display:inline;padding:2px 8px;line-height:1.25}
+.cover.dog{background:#ff2e93}
+.cq{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(30px,3.2vw,44px);line-height:1.05;margin:0 0 14px;max-width:16ch}
+.cby{font-family:'Space Mono',monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:0;padding:2px 8px}
+.ctag{position:absolute;top:-14px;left:24px;background:#fff;font-family:Arial,sans-serif;font-size:15px;padding:3px 10px;transform:rotate(-3deg);box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.who{font-size:17px;margin:0 0 34px;padding:4px 0 4px 14px;border-left:3px solid #ff2e93}
+@media (max-width:600px){.body p{font-size:19px}.sf{font-size:21px}.body>p:first-of-type::first-letter{font-size:72px}.cover{padding:36px 22px 24px;min-height:240px}}
+.logo{transition:color .2s}@media (hover:hover) and (pointer:fine){.logo:hover{color:#ff2e93}}
+.navt{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.burger{display:none}
+@media (max-width:760px){
+.hd{flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.burger{display:flex;flex-direction:column;justify-content:center;gap:6px;width:48px;height:48px;margin-left:auto;cursor:pointer;border:2px solid #111;background:#ffe500;box-sizing:border-box;padding:0 10px}
+.burger span{display:block;height:3px;background:#111;border-radius:2px;transition:transform .2s cubic-bezier(.23,1,.32,1),opacity .15s}
+.navt:checked+.burger{background:#ff2e93}
+.navt:checked+.burger span:nth-child(1){transform:translateY(9px) rotate(45deg)}
+.navt:checked+.burger span:nth-child(2){opacity:0}
+.navt:checked+.burger span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+.navt:focus-visible+.burger{outline:4px solid #ff2e93;outline-offset:3px}
+.nv{display:none;width:100%;flex-direction:column;gap:0;border-top:2px solid #111;margin-top:4px}
+.navt:checked~.nv{display:flex}
+.nv .nb{min-height:52px;line-height:52px;font-size:15px;border-bottom:1px solid #111;padding:0 4px}
+.nv .nb.cur{color:#ff2e93;border-bottom-color:#111}
+}
+@media (max-width:760px) and (prefers-reduced-motion:reduce){.burger span{transition:none}}
+
+.zoom img{cursor:zoom-in}
+.zoom img:focus-visible{outline:4px solid #ff2e93;outline-offset:3px}
+.lbx{position:fixed;inset:0;z-index:1000;background:#111;display:flex;align-items:center;justify-content:center;padding:64px 84px 28px;box-sizing:border-box;cursor:zoom-out}
+.lbx[hidden]{display:none}
+.lbx figure{margin:0;max-width:min(1300px,100%);max-height:100%;display:flex;flex-direction:column;align-items:center;cursor:zoom-out}
+.lbx img{display:block;max-width:100%;max-height:calc(100vh - 170px);width:auto;height:auto;border:2px solid #fbf9f4;cursor:default;animation:lbin .22s cubic-bezier(.23,1,.32,1)}
+.lbx figcaption{color:#fbf9f4;font-family:Newsreader,Georgia,serif;font-size:17px;line-height:1.4;margin-top:14px;text-align:center;max-width:760px;display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:center}
+.lbx figcaption .mo{color:#ffe500}.lbx figcaption a{color:#ffe500}
+.lbx-c{font-family:'Space Mono',monospace;font-size:13px;letter-spacing:.1em;color:#ddd;margin-top:8px}
+.lbx button{position:absolute;width:52px;height:52px;border:2px solid #fbf9f4;background:#111;color:#fbf9f4;font-family:Anton,sans-serif;font-size:26px;line-height:1;cursor:pointer;transition:background .15s,color .15s}
+@media (hover:hover) and (pointer:fine){.lbx button:hover{background:#ff2e93;color:#111}}.lbx button:focus-visible{outline:4px solid #ffe500;outline-offset:3px}
+.lbx-x{top:12px;right:16px;background:#ff2e93!important;color:#111!important;font-size:32px!important}
+.lbx-a{top:50%;margin-top:-26px}.lbx-p{left:16px}.lbx-n{right:16px}
+.lbx.one .lbx-a{display:none}
+@media (max-width:600px){.lbx{padding:64px 12px 84px}.lbx-a{top:auto;bottom:16px;margin:0}.lbx-p{left:calc(50% - 64px)}.lbx-n{right:calc(50% - 64px)}}
+@keyframes lbin{from{opacity:0;transform:scale(.98)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.lbx img{animation:none}}
+
+.mstories{--w:min(1344px,calc(100vw - 96px));width:var(--w);margin-left:calc(50% - var(--w) / 2);margin-top:64px;border-top:2px solid #111;padding-top:24px}
+.msh{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}
+.msh .an{font-size:40px}
+.msb{display:flex;gap:10px}
+.msb button{width:52px;height:52px;border:2px solid #111;background:#fbf9f4;font-family:Anton,sans-serif;font-size:24px;line-height:1;cursor:pointer;box-shadow:3px 3px 0 #111;transition:transform .15s,box-shadow .15s,background .15s}
+@media (hover:hover) and (pointer:fine){.msb button:hover{background:#ff2e93}}.msb button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #111}
+.msb button:focus-visible{outline:4px solid #ff2e93;outline-offset:3px}
+.mtrack{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 12px 18px 2px;scrollbar-width:none;overscroll-behavior-x:contain}
+.mtrack::-webkit-scrollbar{display:none}
+.mcard{flex:0 0 calc(30% - 14px);scroll-snap-align:start;box-sizing:border-box;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;text-decoration:none;color:#111;background:#fbf9f4;border:2px solid #111;border-top:8px solid #ff2e93;padding:22px 24px 20px;box-shadow:6px 6px 0 #111;transition:transform .2s cubic-bezier(.23,1,.32,1),box-shadow .2s cubic-bezier(.23,1,.32,1),background .2s}
+@media (hover:hover) and (pointer:fine){.mcard:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 #111;background:#ffe500}}
+.mcard .hl{font-size:24px;margin:0}
+.mcard .mo{font-size:13px}
+.mcard .mgo{font-family:'Space Mono',monospace;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+@media (max-width:900px){.mcard{flex-basis:calc(45% - 10px)}}
+@media (max-width:600px){.mstories{--w:calc(100vw - 40px)}.mcard{flex-basis:82%}.msh .an{font-size:30px}}
+@media (prefers-reduced-motion:reduce){.mcard,.msb button{transition:none}.mtrack{scroll-behavior:auto}}
+.cwarn{margin:0 0 34px;padding:12px 0 12px 18px;border-left:6px solid #ff2e93;font-size:18px;line-height:1.45;font-weight:600}
+.cwarn .mo{display:block;color:#ff2e93;font-weight:700;margin-bottom:4px}
+.cover.sptc{min-height:480px}.cover.sptc img{object-position:30% 50%}
+
+.logo{position:relative;display:inline-block}
+.ldd{position:absolute;pointer-events:none;overflow:visible}
+.ldd.b{left:calc(100% + 3px);top:-12px;width:26px;height:26px}
+.ldd.s{left:-24px;top:-13px;width:19px;height:19px}
+.ldd.u{left:-2px;bottom:-8px;width:calc(100% + 4px);height:9px}
+.ldd path{fill:none;stroke:#ff2e93;stroke-width:2.5px;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .3s cubic-bezier(.23,1,.32,1)}
+.ldd.u path{stroke-width:3px}
+.ldd path{opacity:0}@media (hover:hover) and (pointer:fine){.logo:hover .ldd path{stroke-dashoffset:0;opacity:1}}
+@media (hover:hover) and (pointer:fine){.logo:hover .ldd.b path:nth-child(2){transition-delay:.06s}}@media (hover:hover) and (pointer:fine){.logo:hover .ldd.b path:nth-child(3){transition-delay:.12s}}
+@media (hover:hover) and (pointer:fine){.logo:hover .ldd.u path{transition:stroke-dashoffset .5s cubic-bezier(.23,1,.32,1) .05s}}
+@media (hover:hover) and (pointer:fine){.logo:hover .ldd.s path{transition-delay:.15s}}
+@media (max-width:760px){.ldd.s{display:none}}
+.ldd path{filter:url(#lcray);stroke-width:3.4px!important}
+.ldd.s path{stroke:#2b3fd6}.ldd.b path{stroke:#2b3fd6}.ldd.u path{stroke:#ff2e93;stroke-width:4px!important}
+@media (prefers-reduced-motion:reduce){.ldd path{transition:none}}
+
+/* more stories: three cards in a row, no sideways scrolling */
+.mtrack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;overflow:visible;padding:0 8px 8px 0;scroll-snap-type:none}
+.mtrack .mcard{flex:none;min-height:220px}
+.msall{font-family:'Space Mono',monospace;font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:#111;border-bottom:3px solid #ff2e93;padding:10px 0 4px}
+@media (hover:hover) and (pointer:fine){.msall:hover{color:#ff2e93}}
+@media (max-width:900px){.mtrack{grid-template-columns:minmax(0,1fr);gap:20px}.mtrack .mcard{min-height:0}}
+/* reading progress */
+.rprog{position:fixed;left:0;top:0;width:100%;height:4px;background:#ff2e93;transform-origin:0 50%;transform:scaleX(0);z-index:60;pointer-events:none}
+/* pull quote: a crayon line draws under it once you reach it */
+.pq .pqu{display:block;width:min(420px,90%);height:14px;margin:-2px 0 12px;overflow:visible}
+.pq .pqu path{fill:none;stroke:#ff2e93;stroke-width:5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;filter:url(#marker);transition:stroke-dashoffset .9s cubic-bezier(.45,0,.25,1) .1s}
+.pq.on .pqu path{stroke-dashoffset:0}
+@media (prefers-reduced-motion:reduce){.pq .pqu path{transition:none;stroke-dashoffset:0}}
+
+/* motion polish: things are just there (no fade-up on scroll), buttons press, banner calms on hover */
+.rv{animation:none!important;opacity:1!important;transform:none!important}
+.btn{transition:background-color .2s ease,border-color .2s ease,color .2s ease,scale .16s cubic-bezier(.23,1,.32,1)}
+.btn:active{scale:.97}
+.mq div{animation-duration:40s!important}
+@media (hover:hover) and (pointer:fine){.mq:hover div{animation-play-state:paused}}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:active{scale:1}}
+</style>
+</head><body>
+<div class="s"><svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="marker" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="n"></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5"></feDisplacementMap></filter></defs></svg><a class="skip" href="#main">Skip to content</a><header class="hd"><svg width="0" height="0" aria-hidden="true" style="position:absolute"><filter id="lcray" filterUnits="userSpaceOnUse" x="-20" y="-20" width="260" height="60"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="9" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -2.6 0 0 0 2.1" result="a"/><feComposite in="SourceGraphic" in2="a" operator="in" result="g"/><feDisplacementMap in="g" in2="n" scale="1.6"/></filter></svg><a class="logo" href="index.html">Alex Andronache<svg class="ldd s" viewBox="0 0 20 20" aria-hidden="true"><path pathLength="1" d="M10 2 L10 18 M2 10 L18 10 M4.5 4.5 L15.5 15.5 M15.5 4.5 L4.5 15.5"/></svg><svg class="ldd b" viewBox="0 0 30 30" aria-hidden="true"><path pathLength="1" d="M3 22 L13 13"/><path pathLength="1" d="M5 28 L19 26"/><path pathLength="1" d="M2 14 Q4 8 3 2"/></svg><svg class="ldd u" viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 6 Q 20 1 40 6 T 80 6 T 120 6 T 160 6 T 198 5"/></svg></a><input type="checkbox" id="navt" class="navt" aria-label="Open menu"><label for="navt" class="burger" aria-hidden="true"><span></span><span></span><span></span></label><nav class="nv" aria-label="Main"><a class="nb" href="index.html">Home</a><a class="nb cur" href="work.html" aria-current="page">Written work</a><a class="nb" href="photography.html">Photography</a><a class="nb" href="about.html">About</a><a class="nb" href="contact.html">Contact</a></nav></header><main id="main"><div class="rprog" aria-hidden="true"></div><section class="sec"><div class="art">
+<a class="back" href="work.html">← All written work</a>
+<p class="mo" style="margin:22px 0 0">Long read · Politics &amp; press · 2026 · 12 min read</p>
+<h1 class="ah">Famine and a free press: is a free press enough to stop people starving?</h1>
+<p class="sf">Amartya Sen argues no major famine has ever happened in a working democracy. Through China, the 1943 Bengal Famine and Haiti, I ask whether that holds, or whether colonialism runs deeper.</p>
+<div class="byl mo"><span>By Alex Andronache</span><span>Written for my BA Journalism at City, University of London</span></div>
+<p class="orig">Originally set as the essay question: “Explain the relationship between famine and a free press.”</p><div class="body"><p>Famine can be defined in the traditional way as “a situation in which there is not enough food, for a great number of people, causing illness and death” (Cambridge University, 2026). However, broader definitions emphasise that famine is not merely a shortage of food, but “a series of increasingly desperate actions by people to obtain food…with profound and long-term disruptive effects on communities” (D’Souza, 1994, p. 369). Similarly, a free press refers to the ability of media institutions, journalists and citizens to express their opinions and reports freely without “retribution from the state” or other individuals (Day, 2021).</p><p>The relationship between famine and free press is most prominently theorised by Amartya Sen (1983; 2001), who famously argues that no substantial famine has ever occurred in a functioning democracy. Sen contends that famine is not caused by an absolute lack of food, and rather by failures in governance, accountability, and distribution. Within this framework, a free press and democracy play a crucial role by exposing food crises, informing the public, and generating the political pressure necessary to compel government intervention.</p><p>However, while the absence of a free press can significantly increase famine risk, it is not, in itself, the primary cause. Rather, famine is more deeply rooted in historical and structural inequalities, particularly those produced by colonialism, conflict, and global economic dependency. Indeed, the absence of democracy and press freedom should often be understood as secondary factors, which are themselves frequently products of colonial rule. As such, the relationship between famine and a free press is more complex and far from straightforward.</p><p>This essay will critically evaluate that relationship through three case studies. China strongly supports Sen’s argument regarding authoritarian governance and information suppression. The Bengal Famine of 1943 complicates his thesis by revealing the deeper role of colonial exploitation. Finally, Haiti demonstrates how colonial legacies and structural dependency continue to produce chronic food insecurity, even where information is relatively accessible. Ultimately, this essay argues that while a free press can help prevent famine, colonialism and structural inequality remain the more fundamental causes of famine vulnerability.</p><h2>Literature Review</h2><p>In Poverty and Famine (1983), Sen argues that famine is not caused by an absolute shortage of food, but by a failure of entitlements, whereby individuals lose the ability to access food due to rising prices, declining wages, or the breakdown of distribution systems. Within this framework, the role of the free press is central. By exposing crises and disseminating information, journalists can generate public pressure and force governments to respond. In Development as Freedom (2001), Sen extends his argument further, suggesting that deprivation exists even in wealthy societies, thereby reinforcing the idea that famine is rooted in inequality rather than scarcity alone. His broader and most influential claim is that famines do not occur in functioning democracies, where governments are held accountable through elections and media scrutiny.</p><p>Sen illustrates this through the Bengal Famine of 1943, arguing that food was available in the region, but colonial policies and official “inaction” destroyed the entitlements of the poor (1983, p. 52). He attributes the scale of the crisis partly to the absence of democratic accountability and the “muzzling” of the press, which delayed both recognition and response. This intervention was widely considered groundbreaking, shifting famine analysis away from the Food Availability Decline (FAD) model (Devereux, 2001), and challenging earlier Malthusian explanations that framed famine as an inevitable natural consequence of population growth (Malthus, 1789). Instead, Sen repositions famine as a man-made phenomenon (Bourne &amp; Dando, 1980), rooted in political and economic failure, and emphasises the importance of social protection systems to safeguard access to food (Cui &amp; Zhang, 2025).</p><p>Nevertheless, while Sen’s framework remains highly influential, it has important limitations. Developed in the late twentieth century, it does not fully account for the contemporary media environment, in which information circulates rapidly and in overwhelming quantities (Vosoughi, Roy and Aral, 2018). Rather than consistently generating political action, this can lead to desensitisation and disengagement, as audiences are exposed to a constant stream of humanitarian crises (Tandon et al., 2022). Moreover, Sen’s emphasis on market entitlements is less effective in explaining modern conflict famines, where food is often deliberately withheld, looted, or weaponised, as seen in Sudan and Somalia, processes that fall outside his original argument (Devereux, 2001).</p><p>Critiques have also challenged the empirical basis of Sen’s analysis. Economists such as Peter Bowbrick (1986) argue that the Bengal famine did involve a significant decline in food availability, partly driven by wartime conditions. During the Second World War, Churchill’s British government prioritised imperial and military needs over colonial welfare, diverting resources away from India (Mukerjee, 2010; Mallik, 2022). While Sen interprets this as a failure of democratic accountability and press freedom, such an explanation risks oversimplification. The colonial administration operated within a system that fundamentally devalued Indian lives. The famine was therefore not merely the result of absent democratic pressure, but of deeper structural inequalities produced by imperial rule (Patnaik, 2017). Colonialism thus emerges as the more fundamental cause, with the lack of democracy and press freedom functioning as important, but secondary, conditions.</p><p>The role of media itself further complicates the relationship. While a free press can serve as a mechanism of accountability, media can also shape and distort public understanding through processes of agenda-setting (McCombs &amp; Shaw, 1972). Media institutions determine which crises receive attention and how they are framed, meaning visibility is always selective and politically mediated. In some contexts, media has been used explicitly as a tool of manipulation (Dewey, 2024), as seen in Nazi Germany contexts, where information was tightly controlled to maintain public support for the regime. Similarly, during the Great Chinese Famine, state-controlled media concealed the failures of the Great Leap Forward, promoting an image of agricultural success while millions starved (Ou &amp; Xiong, 2021). These examples demonstrate that media does not inherently prevent famine. Its impact depends on who controls it, how it operates, and whether information translates into political action.</p><p>Therefore, while Sen establishes an important link between famine prevention, democracy, and press freedom, his theory remains insufficient as a complete explanation. It assumes the presence of functioning democratic institutions and a state both willing and able to respond, conditions that do not hold in many contemporary contexts shaped by conflict, weak governance, and colonial legacies. The relationship between famine and a free press must therefore be understood as contingent, historically situated, and structurally constrained.</p><h2>Case Studies: Media, Democracy, and Famine Prevention</h2><p>A free press and democratic governance can nonetheless play a significant role in preventing famine by creating a cycle of accountability and response. As Sen (1983) argues, journalists can report on emerging food crises, raise public awareness, and generate pressure on governments to intervene through relief programmes, food distribution, or policy change. In democratic systems, the pressure is amplified by the risk of electoral consequences, incentivising governments to act in the public interest. As Plümper and Neumayer (2008) note, democracies are more likely to implement policies that benefit the wider population rather than a narrow elite.</p><p>This dynamic is clearly evident in post-independence India. Following 1947, the establishment of democratic institutions and a relatively free press contributed to prioritising food security and preventing large-scale famines (Drèze, 1990). Here, democracy strengthened political responsiveness, while the presence of a free press acted as an early warning system, ensuring that food crises were addressed before escalating into famine.</p><p>However, the relationship between famine and a free press is not straightforward, as media can also contribute to famine conditions when it is state controlled or manipulated. In authoritarian contexts, a nominally free press may exist in law, but not in practice, allowing governments to suppress information and conceal crises (Hasan &amp; Al-Zaman, 2026). While Sen (2001) emphasises the importance of journalists in identifying early warning signs, this depends on genuine press freedom, which is often absent in such regimes (White, 2015). Through agenda-setting and propaganda, media can shape public perception by controlling what information is visible, meaning that famine can be hidden rather than exposed.</p><p>For example, in North Korea, the state maintains strict control over media, using propaganda to obscure politically induced food shortages and conceal governmental failures (Woo-Cumings, 2002). Similarly, China continues to exercise substantial media control, yet it has not experienced famine in recent decades despite lacking a free press in the liberal democratic sense (Freedom House, 2017; WFP, 2019; Hyun, 2019). This complicates Sen’s argument, as it demonstrates that while press suppression increases famine risk by limiting transparency and accountability, it does not automatically produce famine. The absence of democracy and press freedom is therefore neither a necessary nor sufficient condition for famine. To fully understand famine, one must look beyond media and governance to deeper structural forces.</p><blockquote class="pq"><p>Visibility, therefore, is an important precondition for action, but it is far from sufficient.</p><svg class="pqu" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 9 C40 6 80 5 120 6 C170 7 220 9 297 5"/></svg><cite>From the essay</cite></blockquote><h2>Colonialism and the Structural Causes of Famine</h2><p>Famine is often rooted more deeply in colonial economic structures than in media censorship alone. While Sen (1983) rightly argues that famine frequently occurs where people lack political voice, colonial contexts demonstrate that exploitation, extraction, racial hierarchy and the deliberate suppression of information constitute the primary drivers (Patnaik &amp; Patnaik, 2025; Klid, 2021). Colonial administrations restructured local economies around export production, prioritised imperial interests, and undermined local resilience, creating conditions in which populations became highly vulnerable to food crises.</p><p>The Bengal Famine exemplifies this dynamic. British wartime policies diverted resources away from India, restricted trade, and prioritised imperial military objective over civilian welfare (Mishra et al., 2019). Although the absence of democratic accountability undoubtedly worsened the crisis, the deeper cause lay in the exploitative logic of colonial rule itself. Famine was not simply a result of insufficient press freedom. Rather, the lack of a free press was one component of a broader political economy designed to extract rather than protect.</p><p>Colonialism therefore did not merely coincide with famine and rather created the economic vulnerability that made famine possible, while simultaneously supressing the political institutions that might have prevented it. The absence of democracy and press freedom was, in many cases, itself a product of colonial domination (Pagliawan &amp; Dan, 2025).</p><p>Moreover, the legacies of colonialism continue long after formal independence. Although India has enjoyed democratic governance and a comparatively free press since 1947, it still struggles with entrenched poverty, inefficiencies in the Public Distribution System (PDS), and uneven implementation of nutrition programmes, all of which contribute to persistent malnutrition (Kumar, 2019). This suggests that democracy can mitigate famine risk, but it cannot immediately erase the structural inequalities inherited from colonial rule.</p><p>A similar pattern is visible in Haiti, where French colonial extraction, followed by the punitive indemnity payments and repeated foreign intervention left the country trapped in cycles of debt, environmental degradation, and food dependency (Henochsberg, 2016). These historical burdens continue to shape Haiti’s vulnerability, with a large proportion of the population experiencing chronic food insecurity (Wisner, 2022). Colonialism, therefore, operates as a foundational cause of famine, creating the conditions under which later political failures unfold.</p><h2>Contemporary Limitations: Media Visibility and Humanitarian Inaction</h2><p>Even where famine receives extensive media coverage, visibility alone does not guarantee intervention. In the contemporary digital age, awareness of humanitarian crises is widespread, yet constant exposure can produce echo chambers, fragmented attention, and political paralysis rather than meaningful action (Robinson, 2023; Bunse, 2021).</p><p>Haiti illustrates this clearly, as despite a relatively open media environment, the country continues to face severe food insecurity, while journalists often work under threat and state responses remain inadequate (WFP, 2025; RSF, 2024). Haiti’s chronic vulnerability stems less from a lack of information than from deep structural poverty, weak institutions, and a long history of external exploitation (Kelly, 2018). Dependency theorists such as Andre Gunder Frank (1966) argue that countries like Haiti are maintained in a peripheral position within the global economy, locked into unequal relationships that perpetuate underdevelopment. In such circumstances, international awareness does not necessarily translate into political will.</p><p>A similar pattern can be observed in Gaza. The conflict has generated extraordinary global media attention, yet severe food insecurity persists, demonstrating that publicity alone cannot overcome military blockade, geopolitical interests, or the absence of meaningful international enforcement (Oxfam International, 2024; de Waal, 2024; Khamis &amp; Dogbatse, 2024). Extensive reporting may inform global audiences, but it does not compel powerful actors to act against their strategic interests.</p><p>This is particularly evident in contexts shaped by colonial domination, where historical power imbalances continue to structure vulnerability long after formal colonial rule has ended (Filiu, 2025; Hagan, 2024). Modern media ecosystems can even weaken, rather than strengthen, humanitarian responses. The sheer volume of information available online often produces compassion fatigue and desensitisation, reducing sustained public engagement (Li et al., 2024). Rather than mobilising collective action, oversaturated news cycles can quickly shift attention elsewhere, leaving prolonged crises under-addressed (Hassan, 2025).</p><p>Visibility, therefore, is an important precondition for action, but it is far from sufficient. Information can illuminate suffering, yet it cannot by itself overcome entrenched political interests, structural inequalities, or the enduring legacies of colonialism.</p><h2>Conclusion</h2><p>A free press can play a vital role in famine prevention by exposing crises, informing the public, and increasing governmental accountability, lending significant support for Sen’s argument (1983; 2001). Democracies with robust media institutions are undoubtedly less likely to experience famine, and the historical record strongly supports this claim.</p><p>However, press freedom alone cannot explain why famines occur, nor can it guarantee their resolution. Colonial legacies, armed conflict, state capacity, and global economic inequality often prove more decisive. From the Bengal Famine of 1943 to contemporary Haiti and Gaza, famine emerges not simply from the absence of information, but from enduring structures of power and exploitation.</p><p>The relationship between famine and a free press is therefore contingent rather than causal. While media can illuminate suffering and sometimes catalyse intervention, it cannot by itself dismantle the political and economic systems that produce famine in the first place. Sen was right to emphasise the importance of democracy and information, yet, to fully understand famine, we must also confront the deeper historical and structural forces, particularly colonialism, that make entire populations vulnerable to starvation.</p></div>
+<div class="endbox"><a class="btn" href="assets/5f891c780b53195f7a4d42c402f23d3e.pdf" download="Alex-Andronache-famine-and-a-free-press.pdf">Download PDF</a><span style="font-size:17px">Prefer the original document? The full reference list is in the PDF.</span></div>
+<section class="mstories" aria-label="More stories"><div class="msh"><h2 class="an">More stories</h2><a class="msall" href="work.html">All written work →</a></div><div class="mtrack"><a class="mcard" href="keffiyeh.html"><span class="mo">Feature · Fashion &amp; politics</span><p class="hl">How Gen Z turned the keffiyeh into a statement of solidarity, and style</p><span class="mgo">Read →</span></a><a class="mcard" href="rescue.html"><span class="mo">Feature · Human interest</span><p class="hl">Why rescuing a dog felt like the most ordinary choice Adam ever made</p><span class="mgo">Read →</span></a><a class="mcard" href="change.html"><span class="mo">Essay · Social movements</span><p class="hl">Why change is never linear: social movements and the long road to progress</p><span class="mgo">Read →</span></a><a class="mcard" href="newsroom.html"><span class="mo">Essay · Media history</span><p class="hl">Breaking into the newsroom: women journalists of the 1920s and 1930s</p><span class="mgo">Read →</span></a><a class="mcard" href="gatekeeping.html"><span class="mo">Essay · Media &amp; power</span><p class="hl">Who decides what we see? Gatekeeping, algorithms and the Israel-Gaza war</p><span class="mgo">Read →</span></a><a class="mcard" href="framing.html"><span class="mo">Essay · Photojournalism</span><p class="hl">Visual framing: how photojournalists document Gaza</p><span class="mgo">Read →</span></a><a class="mcard" href="sport.html"><span class="mo">Comment · Sport &amp; gender</span><p class="hl">Views are up. Respect isn’t.</p><span class="mgo">Read →</span></a><a class="mcard" href="court.html"><span class="mo">Court report · News</span><p class="hl">Palestine protester denies assaulting police as court hears bodycam evidence</p><span class="mgo">Read →</span></a></div></section>
+</div></section></main>
+<footer class="ft"><span class="mo">© 2026 Alex Andronache · Visual journalist</span><span class="mo"><a href="mailto:alexandronache57@yahoo.com?subject=Hi%20Alex" target="_blank" rel="noopener">Email</a> · <a href="https://www.instagram.com/alexandronachevis/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.linkedin.com/in/alexmariaandronache" target="_blank" rel="noopener">LinkedIn</a> · <a href="assets/Alex-Andronache-CV.pdf" download="Alex-Andronache-CV.pdf" target="_blank" rel="noopener">CV</a></span></footer></div>
+
+<script>
+class DCLogic{constructor(){this.state=this.state||{};}
+setState(o){Object.assign(this.state,o);document.querySelectorAll('[data-bind]').forEach(el=>{JSON.parse(el.dataset.bind).forEach(([a,t])=>el.setAttribute(a,t.replace(/\{\{\s*(\w+)\s*\}\}/g,(_,k)=>this.state[k]??'')));});}}
+</script>
+<script>
+
+class Component extends DCLogic {
+  componentDidMount() { this.extras(); }
+  componentWillUnmount() { if (this.onProg) { window.removeEventListener('scroll', this.onProg); window.removeEventListener('resize', this.onProg); } if (this.pqo) this.pqo.disconnect(); }
+  extras() {
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // click a photo to see it big, then flick through the rest without closing
+    const imgs = Array.from(document.querySelectorAll('.s .zoom img'));
+    const ord = im => { const f = im.closest('figure'); return f && f.style.order ? parseInt(f.style.order, 10) : 0; };
+    imgs.sort((a, b) => ord(a) - ord(b));
+    if (imgs.length && !document.querySelector('.lbx')) {
+      const box = document.createElement('div');
+      box.className = 'lbx'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', 'Photo viewer'); box.hidden = true;
+      box.innerHTML = '<button class="lbx-x" type="button" aria-label="Close">×</button>'
+        + '<button class="lbx-a lbx-p" type="button" aria-label="Previous photo">←</button><button class="lbx-a lbx-n" type="button" aria-label="Next photo">→</button>'
+        + '<figure><img alt=""><figcaption></figcaption><span class="lbx-c"></span></figure>';
+      document.body.appendChild(box);
+      const bi = box.querySelector('img'), bc = box.querySelector('figcaption'), bx = box.querySelector('.lbx-x'), cnt = box.querySelector('.lbx-c');
+      if (imgs.length < 2) box.classList.add('one');
+      let last = null, cur = 0;
+      const show = i => {
+        cur = (i + imgs.length) % imgs.length; const im = imgs[cur];
+        bi.src = im.currentSrc || im.src; bi.alt = im.alt;
+        const fc = im.closest('figure') && im.closest('figure').querySelector('figcaption');
+        bc.innerHTML = fc ? fc.innerHTML : '';
+        cnt.textContent = imgs.length > 1 ? (cur + 1) + ' / ' + imgs.length : '';
+      };
+      const close = () => { box.hidden = true; document.documentElement.style.overflow = ''; if (last) last.focus(); };
+      box.querySelector('.lbx-p').addEventListener('click', e => { e.stopPropagation(); show(cur - 1); });
+      box.querySelector('.lbx-n').addEventListener('click', e => { e.stopPropagation(); show(cur + 1); });
+      box.addEventListener('click', e => { if (e.target === box || e.target === bx || e.target.tagName === 'FIGURE') close(); });
+      document.addEventListener('keydown', e => {
+        if (box.hidden) return;
+        if (e.key === 'Escape') close();
+        else if (e.key === 'ArrowRight' && imgs.length > 1) show(cur + 1);
+        else if (e.key === 'ArrowLeft' && imgs.length > 1) show(cur - 1);
+      });
+      let sx = null;
+      box.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passive: true });
+      box.addEventListener('touchend', e => { if (sx === null || imgs.length < 2) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); sx = null; });
+      imgs.forEach((im, i) => {
+        im.setAttribute('tabindex', '0'); im.setAttribute('role', 'button');
+        im.setAttribute('aria-label', 'Open photo: ' + (im.alt || 'photo'));
+        const open = () => { last = im; show(i); box.hidden = false; document.documentElement.style.overflow = 'hidden'; bx.focus(); };
+        im.addEventListener('click', open);
+        im.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+      });
+    }
+    // more stories: three other pieces, picked at random for each visit
+    const tr = document.querySelector('.mtrack');
+    if (tr && !tr.dataset.ready) {
+      tr.dataset.ready = '1';
+      const cards = Array.from(tr.children);
+      for (let i = cards.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [cards[i], cards[j]] = [cards[j], cards[i]]; }
+      cards.forEach((c, i) => { if (i < 3) tr.appendChild(c); else c.remove(); });
+    }
+    // reading progress line along the top
+    const bar = document.querySelector('.rprog'), art = document.querySelector('main article') || document.querySelector('main');
+    if (bar && art) {
+      let raf = 0;
+      const upd = () => { raf = 0; const r = art.getBoundingClientRect(), h = r.height - window.innerHeight; const p = h > 0 ? Math.min(1, Math.max(0, -r.top / h)) : 1; bar.style.transform = 'scaleX(' + p.toFixed(4) + ')'; };
+      this.onProg = () => { if (!raf) raf = requestAnimationFrame(upd); };
+      window.addEventListener('scroll', this.onProg, { passive: true }); window.addEventListener('resize', this.onProg); upd();
+    }
+    // pull quote underline draws once when it comes into view
+    const pq = document.querySelector('.pq');
+    if (pq) {
+      if (reduce || !window.IntersectionObserver) pq.classList.add('on');
+      else { this.pqo = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { pq.classList.add('on'); this.pqo.disconnect(); } }), { rootMargin: '0px 0px -25% 0px' }); this.pqo.observe(pq); }
+    }
+  }
+  renderVals(){ return {}; }
+}
+
+(function(){const c=new Component();if(c.componentDidMount)c.componentDidMount();})();
+</script>
+</body></html>
